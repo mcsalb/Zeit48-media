@@ -26,7 +26,7 @@ s_stopp (Hände abwehrend), s_oben (zeigt schräg nach oben), s_daumen.
 Stimme: pro Satz i wird vo/vs_<i>.wav bzw. vo/vs_<i>.mp3 (Ralfs Stimme aus dem Voice Studio) verwendet, sofern
 vo/vs_<i>.txt exakt den aktuellen Sprechtext enthält (sonst gilt die Aufnahme als veraltet). Fehlt sie: Platzhalter espeak-ng.
 Die vs_-Dateien erzeugt voicestudio_tts.py auf dem PC im LAN (Voice Studio ist aus der Cloud nicht erreichbar):
-  python voicestudio_tts.py --story brands/<marke>/posts/KW49/1-mo-reel/story.json   -> danach vo/vs_* committen.
+  python tools/voicestudio_tts.py --story brands/<marke>/posts/KW49/1-mo-reel/story.json   -> danach vo/vs_* committen.
 """
 import json,sys,os,re,subprocess,wave,http.server,threading,functools
 import numpy as np
