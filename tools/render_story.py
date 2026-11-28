@@ -23,23 +23,37 @@ stamp (Stempel, knallt rein; <small> für Unterzeile), big (große Zahl), mono. 
 Posen (brands/_shared/timo/real/): r_neutral, r_neutral2 (Hände gefaltet/unten), r_zeig, r_zeig2, r_zeig3 (Zeigefinger),
 r_wow (überrascht, Hände hoch), r_shrug (Achselzucken), r_hand (präsentiert zur Seite), r_kinn (nachdenklich), r_zwinker (Daumen + Zwinkern),
 s_stopp (Hände abwehrend), s_oben (zeigt schräg nach oben), s_daumen.
-Stimme: Platzhalter espeak-ng (mb-de6). Liegt im Ordner stimme.wav/stimme.mp3 + "pausen" fehlen nicht -> TODO Voice Studio.
+Stimme: pro Satz i wird vo/vs_<i>.wav bzw. vo/vs_<i>.mp3 (Ralfs Stimme aus dem Voice Studio) verwendet, sofern
+vo/vs_<i>.txt exakt den aktuellen Sprechtext enthält (sonst gilt die Aufnahme als veraltet). Fehlt sie: Platzhalter espeak-ng.
+Die vs_-Dateien erzeugt voicestudio_tts.py auf dem PC im LAN (Voice Studio ist aus der Cloud nicht erreichbar):
+  python voicestudio_tts.py --story brands/<marke>/posts/KW49/1-mo-reel/story.json   -> danach vo/vs_* committen.
 """
 import json,sys,os,re,subprocess,wave,http.server,threading,functools
 import numpy as np
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
+def sprechtext(z):
+    return z.get('sprech') or re.sub(r'[\[\]]','',z['text']).replace('%',' Prozent')
+def stimme(vo,i,txt):
+    """Voice-Studio-Aufnahme vo/vs_<i>.(wav|mp3) nutzen, wenn vo/vs_<i>.txt zum aktuellen Sprechtext passt."""
+    t=vo/f'vs_{i}.txt'
+    if not t.exists() or t.read_text(encoding='utf-8').strip()!=txt.strip():return None
+    for ext in ('wav','mp3'):
+        if (vo/f'vs_{i}.{ext}').exists():return vo/f'vs_{i}.{ext}'
+    return None
 def voice(d,saetze):
-    vo=d/'vo';vo.mkdir(exist_ok=True);SR=22050;gap=.35;t=.25;parts=[];segs=[]
+    vo=d/'vo';vo.mkdir(exist_ok=True);SR=22050;gap=.35;t=.25;parts=[];segs=[];quelle=[]
     for i,z in enumerate(saetze):
-        txt=z.get('sprech') or re.sub(r'[\[\]]','',z['text']).replace('%',' Prozent')
-        f=vo/f'l{i}.wav';subprocess.run(['espeak-ng','-v','mb-de6','-s','172','-p','45','-w',str(f),txt],check=True)
+        txt=sprechtext(z);f=vo/f'l{i}.wav';src=stimme(vo,i,txt)
+        if src:subprocess.run(['ffmpeg','-y','-loglevel','error','-i',str(src),'-ac','1','-ar',str(SR),'-sample_fmt','s16',str(f)],check=True);quelle.append('voicestudio')
+        else:subprocess.run(['espeak-ng','-v','mb-de6','-s','172','-p','45','-w',str(f),txt],check=True);quelle.append('espeak')
         w=wave.open(str(f));assert w.getframerate()==SR;a=np.frombuffer(w.readframes(w.getnframes()),dtype=np.int16).astype(np.float32)
         nz=np.where(np.abs(a)>300)[0];a=a[nz[0]:nz[-1]+1];segs.append({'i':i,'t0':round(t,3),'t1':round(t+len(a)/SR,3)});parts.append(a);t+=len(a)/SR+gap
     out=np.zeros(int((t+.1)*SR),dtype=np.float32)
     for s,a in zip(segs,parts):k=int(s['t0']*SR);out[k:k+len(a)]+=a
     w=wave.open(str(vo/'voice.wav'),'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes(np.clip(out,-32767,32767).astype(np.int16).tobytes());w.close()
     json.dump({'segs':segs,'T':round(t+.1,2)},open(vo/'sync.json','w'))
+    print('Stimme:',', '.join(f'{i}:{q}' for i,q in enumerate(quelle)))
 def run(p):
     p=Path(p).resolve();d=p.parent;S=json.loads(p.read_text(encoding='utf-8'));voice(d,S['saetze'])
     class Q(http.server.SimpleHTTPRequestHandler):
