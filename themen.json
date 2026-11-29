@@ -467,6 +467,81 @@
     "audioId": "302055452405923",
     "titel": "Me Gusta (Instrumental) – Giulio Cercato"
    }
+  },
+  {
+   "datum": "2026-11-30",
+   "kw": 49,
+   "tag": "mo",
+   "format": "reel",
+   "thema": "jugend-pausen",
+   "hook": "Dein Azubi macht 60 Minuten Pause. Zu viel?",
+   "ordner": "posts/KW49/1-mo-reel",
+   "musik": {
+    "audioId": "534836465627737",
+    "titel": "Midnight Dreamer – Giulio Cercato"
+   }
+  },
+  {
+   "datum": "2026-12-01",
+   "kw": 49,
+   "tag": "di",
+   "format": "karussell",
+   "thema": "hoechstarbeitszeit-8-10",
+   "hook": "10 Stunden arbeiten?",
+   "ordner": "posts/KW49/2-di-karussell"
+  },
+  {
+   "datum": "2026-12-02",
+   "kw": 49,
+   "tag": "mi",
+   "format": "bild",
+   "thema": "pov-jahresende",
+   "hook": "Wer hat noch wie viel Resturlaub?",
+   "ordner": "posts/KW49/3-mi-bild"
+  },
+  {
+   "datum": "2026-12-03",
+   "kw": 49,
+   "tag": "do",
+   "format": "reel",
+   "thema": "timer-vergessen",
+   "hook": "Feierabend. Und der Timer läuft noch.",
+   "ordner": "posts/KW49/4-do-reel",
+   "musik": {
+    "audioId": "1540755600953104",
+    "titel": "Stardust (Instrumental) – Giulio Cercato"
+   }
+  },
+  {
+   "datum": "2026-12-04",
+   "kw": 49,
+   "tag": "fr",
+   "format": "bild",
+   "thema": "zahl-15",
+   "hook": "15 Minuten je Pausenabschnitt",
+   "ordner": "posts/KW49/5-fr-bild"
+  },
+  {
+   "datum": "2026-12-05",
+   "kw": 49,
+   "tag": "sa",
+   "format": "karussell",
+   "thema": "vertrauensarbeitszeit",
+   "hook": "Vertrauensarbeitszeit = nichts notieren?",
+   "ordner": "posts/KW49/6-sa-karussell"
+  },
+  {
+   "datum": "2026-12-06",
+   "kw": 49,
+   "tag": "so",
+   "format": "reel",
+   "thema": "pov-excel",
+   "hook": "POV: Die Stunden-Excel hat 14 Reiter.",
+   "ordner": "posts/KW49/7-so-reel",
+   "musik": {
+    "audioId": "2249484511917953",
+    "titel": "Life Is Good (Instrumental) – Jonny Houlihan"
+   }
   }
  ]
 }

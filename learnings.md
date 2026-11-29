@@ -35,3 +35,4 @@ Jeden Sonntag vor der Produktion: Metricool-Zahlen der Vorwoche lesen (Aufrufe/R
 - Feed: alle 4 Posts 7–8 Aufrufe, 1–3 Likes; Karussells „Sonntags arbeiten?“ und Bild „16 Bundesländer“ je 3 Likes. Shares, Saves, Kommentare weiterhin 0, keine neuen Follower messbar.
 - Bedeutung: Wiedererkennbarer POV-Alltag bringt Reichweite, eine echte Rechtsfrage hält länger. Funktions-Reel ohne Spannung fällt durch → Funktion als kleines Drama erzählen (Problem → Lösung), umgesetzt im Timo-Reel „Timer läuft noch“. Musik ohne erkennbaren Effekt. Feed-Reichweite sehr niedrig, Muster weiter vorläufig.
 - zeit48.de für den Faktencheck erneut nicht abrufbar (Berechtigung). Funktionen nur nach themen.json genannt.
+- KW49 geplant: alle 3 Reels als Timo-Story-Reels (Stimme noch espeak-Platzhalter). Musik: Midnight Dreamer, Stardust (Instr.), Life Is Good (Instr.). Thema „mythos-kleinbetrieb“ zurückgestellt (Reform weiter offen), stattdessen Mythen zu § 16 Abs. 2 ArbZG.
