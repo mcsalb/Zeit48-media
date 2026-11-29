@@ -1,0 +1,26 @@
+{
+ "typ": "karussell",
+ "titel": "büro+-Tipp: Auswertungen statt Excel",
+ "fuss": "Mattes Computersysteme GmbH · Albstadt",
+ "folien": [
+  {"label": "BÜRO+-TIPP · ZUM SPEICHERN", "hook": "Die Excel-Liste<br>am Monatsende?<br><em>Muss nicht sein.</em>", "hg": 100, "text": "Die Zahlen liegen meist <b>schon in büro+</b>. Sie werden nur jedes Mal neu abgetippt.", "note": "wischen →"},
+  {"label": "1 · DAS MUSTER", "hook": "Kennen Sie<br><em>das?</em>", "hg": 120, "x": [
+    "Export aus büro+, Nacharbeit in Excel",
+    "Jeden Monat dieselben Formeln neu",
+    "Zwei Listen, zwei Ergebnisse",
+    "Nur eine Person weiß, wie es geht"]},
+  {"label": "2 · ERST DIE FRAGE", "hook": "Welche Zahl<br><em>brauchen Sie wirklich?</em>", "hg": 96, "ck": [
+    "Wer schaut drauf – Geschäftsführung, Vertrieb, Lager?",
+    "Wie oft – täglich, wöchentlich, monatlich?",
+    "Welche Entscheidung hängt daran?"]},
+  {"label": "3 · DER UNTERSCHIED", "hook": "Einmal einrichten.<br><em>Immer aktuell.</em>", "hg": 100, "vs": [
+    {"l": "Excel-Liste", "t": "Stand vom letzten Export, Fehler beim Kopieren"},
+    {"l": "Auswertung auf büro+-Daten", "t": "Greift direkt auf die Daten zu, kein Abtippen", "gut": true}]},
+  {"label": "4 · WENN MEHR NÖTIG IST", "hook": "Power BI<br><em>auf büro+-Daten.</em>", "hg": 110, "chips": ["Lagerbestände", "Umsatz", "Bewegungen"], "text": "Für Dashboards, die mehrere Kennzahlen zusammenbringen, binden wir <b>Power BI</b> an Ihre büro+-Daten an."},
+  {"label": "5 · SO STARTEN SIE", "hook": "Mit <em>einer</em><br>Liste anfangen.", "hg": 120, "ck": [
+    "Die Liste wählen, die am meisten Zeit kostet",
+    "Gemeinsam klären, woher jede Zahl kommt",
+    "Auswertung einrichten und vergleichen"]},
+  {"cta": true}
+ ]
+}

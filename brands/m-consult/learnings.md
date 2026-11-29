@@ -11,3 +11,10 @@ Jeden Sonntag: Metricool-Zahlen der Vorwoche eintragen (Reichweite, Saves, Share
 - WebFetch auf m-consult.tech lief nicht (Freigabe-Timeout) → reybex-Aussagen nur auf themen.json-Niveau (täglicher Bericht / Ereignis-Agent).
 - Reel-Vorlage M-Consult ist hell, auch mit dark:true; Inhalt sitzt im oberen Drittel – ggf. mehr Listenpunkte/größere Schrift testen.
 - Instagram-Musik: Audio-Katalog liefert 403 → Reels ohne Musik eingeplant.
+
+### KW49 (Auswertung 22.–29.11.2026)
+- LinkedIn: Bild Excel (23.11.) 5 Impressionen; Reel KI-Agent (25.11.) 4 Impressionen; keine Reaktionen/Klicks.
+- Instagram: Bild Reichweite 0; Reel Reichweite 1 (2 Views); keine Saves/Shares.
+- Ableitung: Reichweite fast null – Profil noch ohne Follower-Basis. Diese Woche speicherbare Formate (Checkliste als Bild, Karussell als LinkedIn-PDF) testen.
+- Geplant: Mo Bild „ERP-Wechsel: 5 Fragen“ (Wechsel), Mi Karussell Integrationen (reybex, „über 100 laut Reybex“, keine einzelnen Plattformen genannt).
+- WebFetch auf m-consult.tech erneut nicht möglich (Freigabe-Timeout) → nur Aussagen aus themen.json.

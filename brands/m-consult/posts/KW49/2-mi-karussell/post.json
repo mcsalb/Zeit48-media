@@ -1,0 +1,23 @@
+{
+ "typ": "karussell",
+ "titel": "Ein System. Alles verbunden. – Integrationen in reybex",
+ "fuss": "M-Consult GmbH · Reybex-Partner aus Albstadt",
+ "folien": [
+  {"label": "REYBEX · INTEGRATIONEN", "hook": "Alles läuft.<br><em>Nur nicht<br>zusammen.</em>", "hg": 112, "text": "Shop hier, Marktplatz dort, Versand und Buchhaltung woanders. <b>Was passiert, wenn alles verbunden ist?</b>", "note": "wischen →"},
+  {"label": "1 · DAS PROBLEM", "hook": "Jedes System<br><em>für sich.</em>", "hg": 120, "x": [
+    "Bestellungen aus mehreren Kanälen von Hand übernehmen",
+    "Bestände in jedem Kanal einzeln pflegen",
+    "Versanddaten abtippen",
+    "Zahlungen und Belege nachträglich zuordnen"]},
+  {"label": "2 · DIE IDEE", "hook": "Ein System.<br><em>Alles verbunden.</em>", "hg": 110, "text": "reybex verbindet laut Reybex <b>über 100 Integrationen</b> mit dem ERP.", "chips": ["Shops", "Marktplätze", "Versand", "Zahlung", "Finanzen"]},
+  {"label": "3 · DER UNTERSCHIED", "hook": "Einmal pflegen.<br><em>Überall aktuell.</em>", "hg": 104, "vs": [
+    {"l": "Ohne Anbindung", "t": "Daten wandern per Hand von System zu System"},
+    {"l": "Mit Anbindung an reybex", "t": "Aufträge, Bestände und Belege laufen an einer Stelle zusammen", "gut": true}]},
+  {"label": "4 · UNSER VORGEHEN", "hook": "Erst prüfen,<br><em>dann verbinden.</em>", "hg": 110, "ck": [
+    "Alle heutigen Systeme und Kanäle auflisten",
+    "Prüfen, welche Integration es dafür gibt",
+    "Reihenfolge festlegen: wichtigster Kanal zuerst",
+    "Testen, bevor der Kanal live geht"]},
+  {"cta": true}
+ ]
+}

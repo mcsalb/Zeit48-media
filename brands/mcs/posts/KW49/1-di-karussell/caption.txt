@@ -1,0 +1,13 @@
+Jeden Monat dieselbe Excel-Liste – obwohl die Zahlen längst in büro+ stehen?
+
+In vielen Betrieben läuft es so: Daten aus büro+ exportieren, in Excel nacharbeiten, Formeln anpassen, verschicken. Das kostet Zeit, und spätestens bei der zweiten Version weiß niemand mehr, welche Zahl stimmt.
+
+Bevor Sie etwas bauen, lohnt die Frage: Welche Zahl brauchen Sie wirklich – wer schaut drauf, wie oft, und welche Entscheidung hängt daran?
+
+Eine Auswertung, die direkt auf Ihre büro+-Daten zugreift, richten Sie einmal ein. Danach ist sie aktuell, ohne Abtippen und ohne Kopierfehler.
+
+Wenn mehrere Kennzahlen zusammenkommen sollen – Lagerbestände, Umsatz, Bewegungen –, binden wir Power BI an Ihre büro+-Daten an.
+
+Unser Tipp: Fangen Sie mit der einen Liste an, die heute am meisten Zeit frisst. Gespräch vereinbaren: mcs-alb.de
+
+#microtech #bueroplus #PowerBI #Mittelstand #Auswertung

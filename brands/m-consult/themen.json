@@ -144,6 +144,24 @@
    "hook": "Ihr ERP meldet sich morgens.",
    "ordner": "brands/m-consult/posts/KW48/2-mi-reel",
    "kw": 48
+  },
+  {
+   "datum": "2026-11-30",
+   "tag": "mo",
+   "format": "bild",
+   "thema": "wechsel-checkliste",
+   "hook": "Bevor Sie das ERP wechseln: 5 Fragen.",
+   "ordner": "brands/m-consult/posts/KW49/1-mo-bild",
+   "kw": 49
+  },
+  {
+   "datum": "2026-12-02",
+   "tag": "mi",
+   "format": "karussell",
+   "thema": "reybex-integrationen",
+   "hook": "Alles läuft. Nur nicht zusammen.",
+   "ordner": "brands/m-consult/posts/KW49/2-mi-karussell",
+   "kw": 49
   }
  ]
 }

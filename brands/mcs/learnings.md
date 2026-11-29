@@ -11,3 +11,11 @@ Jeden Sonntag: Metricool-Zahlen der Vorwoche eintragen (Reichweite, Saves, Share
 - Hinweis: WebFetch auf mcs-alb.de lief in diesem Lauf nicht (Freigabe-Timeout) → Produktaussagen nur aus themen.json/Beispielen, bewusst allgemein gehalten.
 - Reel-Vorlage: vs-Blöcke ohne Hook wirken leer, „schlecht“-Box auf dunklem Grund sehr kontrastarm → immer Hook dazu.
 - Instagram-Musik: Audio-Katalog liefert 403 → Reels ohne Musik eingeplant.
+
+### KW49 (Auswertung 22.–29.11.2026)
+- LinkedIn: Karussell E-Rechnung (24.11.) 10 Impressionen, 6 Klicks, 0 Reaktionen; Reel Wareneingang (26.11.) 21 Impressionen, 1 Klick.
+- Instagram: Karussell Reichweite 5, 0 Saves/Shares; Reel Reichweite 8 (9 Views), 0 Saves/Shares.
+- Ableitung (sehr kleine Basis): Karussell holt auf LinkedIn viele Klicks pro Impression (Dokument wird geöffnet) → Di-Karussell beibehalten; Reel bringt mehr Impressionen.
+- Beste LinkedIn-Zeit laut Metricool weiter werktags 11 Uhr.
+- Geplant: Di Karussell „Auswertungen statt Excel“ (Tipps), Do Bild Support (Menschen).
+- PROBLEM: brands/mcs/assets/ enthält nur logo.svg – keine echten Screenshots/Fotos. WebFetch auf mcs-alb.de erneut nicht möglich (Freigabe-Timeout). Posts deshalb ohne Produktbild → Ralf muss echte Bilder (screen-*, foto-*) nach brands/mcs/assets/ hochladen.
