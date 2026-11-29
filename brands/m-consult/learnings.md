@@ -18,3 +18,4 @@ Jeden Sonntag: Metricool-Zahlen der Vorwoche eintragen (Reichweite, Saves, Share
 - Ableitung: Reichweite fast null – Profil noch ohne Follower-Basis. Diese Woche speicherbare Formate (Checkliste als Bild, Karussell als LinkedIn-PDF) testen.
 - Geplant: Mo Bild „ERP-Wechsel: 5 Fragen“ (Wechsel), Mi Karussell Integrationen (reybex, „über 100 laut Reybex“, keine einzelnen Plattformen genannt).
 - WebFetch auf m-consult.tech erneut nicht möglich (Freigabe-Timeout) → nur Aussagen aus themen.json.
+- Metricool: alle Posts als Entwurf (LinkedIn + Instagram kombiniert) auf 11:00 angelegt; Karussell auf LinkedIn als PDF.

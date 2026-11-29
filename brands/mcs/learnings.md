@@ -19,3 +19,4 @@ Jeden Sonntag: Metricool-Zahlen der Vorwoche eintragen (Reichweite, Saves, Share
 - Beste LinkedIn-Zeit laut Metricool weiter werktags 11 Uhr.
 - Geplant: Di Karussell „Auswertungen statt Excel“ (Tipps), Do Bild Support (Menschen).
 - PROBLEM: brands/mcs/assets/ enthält nur logo.svg – keine echten Screenshots/Fotos. WebFetch auf mcs-alb.de erneut nicht möglich (Freigabe-Timeout). Posts deshalb ohne Produktbild → Ralf muss echte Bilder (screen-*, foto-*) nach brands/mcs/assets/ hochladen.
+- Metricool: alle Posts als Entwurf (LinkedIn + Instagram kombiniert) auf 11:00 angelegt; Karussell auf LinkedIn als PDF.
