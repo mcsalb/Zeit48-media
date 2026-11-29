@@ -1,0 +1,62 @@
+{
+ "wortmarke": "CHEFSACHE<b>48</b>",
+ "farben": {
+  "acc": "#F2A33A",
+  "acc2": "#E08414",
+  "dk": "#1E3B2C",
+  "bg": "#F1ECE2"
+ },
+ "schritte": true,
+ "saetze": [
+  {
+   "text": "Material zum Einkaufspreis weitergeben? Dann [zahlst du drauf.]",
+   "sprech": "Material zum Einkaufspreis weitergeben? Dann zahlst du drauf.",
+   "label": "geld — material",
+   "pose": "r_zeig2",
+   "pose2": "r_wow",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:130px;top:50px;width:600px;height:290px;transform:rotate(-4deg)'><div style='padding:30px 34px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>ANGEBOT · POS. 3 MATERIAL</div><div style='display:flex;justify-content:space-between;margin-top:26px;font-family:IT;font-size:34px'><span>Einkauf</span><b>1.000 €</b></div><div style='display:flex;justify-content:space-between;margin-top:14px;font-family:IT;font-size:34px'><span>Verkauf</span><b>1.000 €</b></div></div></div><div class='pill' data-d='0.8' style='left:600px;top:30px;transform:rotate(6deg)'>0 € Aufschlag</div><div class='q' data-d='1.5' style='left:780px;top:230px'>?</div><div class='q' data-d='2' style='left:860px;top:350px'>?</div>"
+  },
+  {
+   "text": "Bestellen, abholen, lagern, Reste: Das kostet [deine Zeit.]",
+   "sprech": "Bestellen, abholen, lagern, Reste: Das kostet deine Zeit.",
+   "label": "geld — material",
+   "pose": "r_kinn",
+   "pose2": "r_shrug",
+   "pose2_bei": 0.6,
+   "karten": "<div class='tag' data-d='0' style='left:120px;top:60px;transform:rotate(-3deg)'>bestellen</div><div class='tag' data-d='0.5' style='left:470px;top:40px;transform:rotate(4deg)'>abholen</div><div class='tag' data-d='1' style='left:180px;top:200px;transform:rotate(2deg)'>lagern</div><div class='tag' data-d='1.5' style='left:560px;top:190px;transform:rotate(-4deg)'>Reste &amp; Verschnitt</div><div class='pill' data-d='2.3' style='left:300px;top:340px;transform:rotate(-2deg)'>alles unbezahlt?</div>"
+  },
+  {
+   "text": "Beispiel: 1.000 € Material, 15 % Aufschlag: [150 € mehr.]",
+   "sprech": "Beispiel: tausend Euro Material, fünfzehn Prozent Aufschlag: hundertfünfzig Euro mehr.",
+   "label": "beispielrechnung",
+   "pose": "r_hand",
+   "pose2": "r_zeig",
+   "pose2_bei": 0.65,
+   "karten": "<div class='kc' data-d='0' style='left:110px;top:40px;width:640px;height:320px;transform:rotate(-2deg)'><div style='padding:28px 36px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>BEISPIEL</div><div style='display:flex;justify-content:space-between;margin-top:22px;font-family:IT;font-size:34px'><span>Einkauf</span><b>1.000 €</b></div><div data-d='0.8' style='position:relative;display:flex;justify-content:space-between;margin-top:14px;font-family:IT;font-size:34px'><span>+ 15 % Aufschlag</span><b>150 €</b></div><div data-d='1.6' style='position:relative;display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:3px solid #1A1A1A;font-family:IT;font-size:38px'><span>Verkauf</span><b>1.150 €</b></div></div></div><div class='stamp' data-d='3.2' style='left:470px;top:240px;transform:rotate(-8deg)'>+150&nbsp;€<small>PRO AUFTRAG</small></div>"
+  },
+  {
+   "text": "Und du trägst das Risiko: Gewährleistung, Bruch, [Preissprünge.]",
+   "sprech": "Und du trägst das Risiko: Gewährleistung, Bruch, Preissprünge.",
+   "label": "risiko",
+   "pose": "s_stopp",
+   "pose2": "r_zeig3",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:140px;top:50px;width:800px;height:300px;transform:rotate(2deg)'><div style='padding:30px 38px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>WER HAFTET?</div><div data-d='0.6' style='position:relative;font-family:IT;font-weight:600;font-size:40px;margin-top:22px'>✕ Mangel am Material</div><div data-d='1.2' style='position:relative;font-family:IT;font-weight:600;font-size:40px;margin-top:12px'>✕ Bruch beim Transport</div><div data-d='1.8' style='position:relative;font-family:IT;font-weight:600;font-size:40px;margin-top:12px'>✕ Preis steigt bis zum Einbau</div></div></div>"
+  },
+  {
+   "text": "Also: Aufschlag festlegen und auf [jedes Angebot!]",
+   "sprech": "Also: Aufschlag festlegen und auf jedes Angebot!",
+   "label": "fazit",
+   "pose": "r_zeig",
+   "pose2": "r_zwinker",
+   "pose2_bei": 0.5,
+   "karten": "<div class='kc' data-d='0' style='left:140px;top:60px;width:640px;height:280px;transform:rotate(-3deg)'><div style='padding:30px 38px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>KALKULATION</div><div style='font-family:IT;font-weight:700;font-size:44px;margin-top:22px'>✓ Aufschlag fest drin</div><div class='mono' style='font-size:26px;margin-top:20px;color:var(--dk)'>Höhe: deine Entscheidung</div></div></div><div class='pill' data-d='1.2' style='left:620px;top:330px;transform:rotate(5deg)'>speichern ↓</div><div class='tag' data-d='1.8' style='left:220px;top:400px'>→ einem Chef schicken</div>"
+  }
+ ],
+ "pose_ende": "r_neutral",
+ "ende": {
+  "cta": "Speichern & einem Chef schicken ✓",
+  "hinweis": "Beispielrechnung · deine Zahlen können anders sein"
+ }
+}

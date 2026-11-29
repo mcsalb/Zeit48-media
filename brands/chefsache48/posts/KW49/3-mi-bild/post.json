@@ -1,0 +1,14 @@
+{
+ "typ": "bild",
+ "label": "TEAM · PERSONAL",
+ "hook": "KRANK-<br>MELDUNG:<br><em>ABRUFEN.</em>",
+ "hg": 104,
+ "text": "Seit 2023 holst du die eAU bei der Krankenkasse ab. <b>Der gelbe Zettel kommt nicht mehr.</b>",
+ "ck": [
+  "Mitarbeiter meldet sich weiter sofort krank – mit voraussichtlicher Dauer",
+  "Abruf erst danach, frühestens am Tag nach dem Arztbesuch",
+  "Mind. 1× pro Woche Rückmeldungen abholen",
+  "Privatversicherte: weiter Papier vom Arzt"
+ ],
+ "fuss": "Keine Rechtsberatung · Stand: November 2026"
+}

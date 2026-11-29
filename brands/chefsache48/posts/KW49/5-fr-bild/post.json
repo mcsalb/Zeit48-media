@@ -1,0 +1,14 @@
+{
+ "typ": "bild",
+ "label": "PFLICHTEN & FRISTEN",
+ "hook": "KASSEN-<br>NACHSCHAU:<br><em>UNANGEMELDET.</em>",
+ "hg": 88,
+ "text": "Gilt für elektronische Kassen <b>und</b> offene Ladenkasse (§ 146b AO).",
+ "ck": [
+  "Prüfer darf vorher anonym beobachten und testkaufen",
+  "Vorlegen: Kassenbuch, Aufzeichnungen, Kassendaten, Organisationsunterlagen",
+  "Team einweisen: Wer gibt Auskunft, wenn du weg bist?"
+ ],
+ "note": "Kann direkt in eine Außenprüfung übergehen!",
+ "fuss": "Keine Steuerberatung · Stand: November 2026"
+}

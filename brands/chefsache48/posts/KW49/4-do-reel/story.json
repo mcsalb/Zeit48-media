@@ -1,0 +1,60 @@
+{
+ "wortmarke": "CHEFSACHE<b>48</b>",
+ "farben": {
+  "acc": "#F2A33A",
+  "acc2": "#E08414",
+  "dk": "#1E3B2C",
+  "bg": "#F1ECE2"
+ },
+ "schritte": true,
+ "saetze": [
+  {
+   "text": "Weißt du, wie viel Geld [in 4 Wochen] auf dem Konto ist?",
+   "sprech": "Weißt du, wie viel Geld in vier Wochen auf dem Konto ist?",
+   "label": "geld — liquidität",
+   "pose": "r_zeig",
+   "pose2": "r_kinn",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:140px;top:50px;width:600px;height:280px;transform:rotate(-4deg)'><div style='padding:30px 34px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>KONTOSTAND · IN 4 WOCHEN</div><div class='big' style='font-size:110px;margin-top:20px'>? ? ? €</div></div></div><div class='q' data-d='1' style='left:780px;top:220px'>?</div><div class='q' data-d='1.5' style='left:860px;top:340px'>?</div>"
+  },
+  {
+   "text": "Dafür reichen [15 Minuten] am Freitag.",
+   "sprech": "Dafür reichen fünfzehn Minuten am Freitag.",
+   "label": "der tipp",
+   "pose": "s_daumen",
+   "karten": "<div class='kc' data-d='0' style='left:180px;top:60px;width:260px;height:280px;transform:rotate(-5deg)'><div style='height:66px;background:var(--acc);border-bottom:3px solid #1A1A1A;border-radius:23px 23px 0 0;font-family:MO;font-size:26px;display:flex;align-items:center;justify-content:center'>FREITAG</div><div class='big' style='text-align:center;font-size:110px;margin-top:20px'>15'</div></div><div class='pill' data-d='0.8' style='left:520px;top:120px;transform:rotate(4deg)'>jede Woche</div><div class='tag' data-d='1.4' style='left:520px;top:250px'>Kaffee + Konto</div>"
+  },
+  {
+   "text": "Kontostand plus sichere Eingänge, minus [feste Ausgaben.]",
+   "sprech": "Kontostand plus sichere Eingänge, minus feste Ausgaben.",
+   "label": "so geht's",
+   "pose": "r_hand",
+   "pose2": "r_zeig2",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:110px;top:30px;width:700px;height:380px;transform:rotate(-2deg)'><div style='padding:26px 36px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>BEISPIEL · NÄCHSTE 4 WOCHEN</div><div style='display:flex;justify-content:space-between;margin-top:20px;font-family:IT;font-size:34px'><span>Kontostand heute</span><b>18.000 €</b></div><div data-d='0.8' style='position:relative;display:flex;justify-content:space-between;margin-top:12px;font-family:IT;font-size:34px'><span>+ sichere Eingänge</span><b>12.000 €</b></div><div data-d='1.6' style='position:relative;display:flex;justify-content:space-between;margin-top:12px;font-family:IT;font-size:34px'><span>− Lohn, Miete, Lieferanten</span><b>22.000 €</b></div><div data-d='2.4' style='position:relative;display:flex;justify-content:space-between;margin-top:16px;padding-top:12px;border-top:3px solid #1A1A1A;font-family:IT;font-size:38px'><span>Puffer</span><b>8.000 €</b></div></div></div>"
+  },
+  {
+   "text": "Im Beispiel bleiben nur [8.000 € Puffer.] Eine Steuerzahlung, und es wird eng.",
+   "sprech": "Im Beispiel bleiben nur achttausend Euro Puffer. Eine Steuerzahlung, und es wird eng.",
+   "label": "beispielrechnung",
+   "pose": "r_wow",
+   "pose2": "r_shrug",
+   "pose2_bei": 0.55,
+   "karten": "<div class='kc' data-d='0' style='left:110px;top:60px;width:860px;height:300px;transform:rotate(-2deg)'><div style='padding:30px 38px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>PUFFER (BEISPIEL)</div><div style='margin-top:26px;font-family:IT;font-weight:600;font-size:32px'>vorher</div><div style='display:flex;align-items:center;gap:16px;margin-top:8px'><div data-d='0.3' data-w='520' style='height:46px;background:var(--dk);border:3px solid #1A1A1A;border-radius:10px'></div><b style='font-family:IT;font-size:34px'>8.000 €</b></div><div style='margin-top:20px;font-family:IT;font-weight:600;font-size:32px'>nach Steuerzahlung</div><div style='display:flex;align-items:center;gap:16px;margin-top:8px'><div data-d='2.2' data-w='90' style='height:46px;background:#D2462E;border:3px solid #1A1A1A;border-radius:10px'></div><b style='font-family:IT;font-size:34px'>knapp!</b></div></div></div>"
+  },
+  {
+   "text": "Wird's knapp? Dann [jetzt] mahnen oder Zahlungen schieben – nicht erst am Monatsende.",
+   "sprech": "Wird's knapp? Dann jetzt mahnen oder Zahlungen schieben, nicht erst am Monatsende.",
+   "label": "fazit",
+   "pose": "s_stopp",
+   "pose2": "r_zwinker",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:140px;top:50px;width:760px;height:220px;transform:rotate(-3deg)'><div style='padding:30px 38px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>FREITAG · 15 MIN</div><div style='font-family:IT;font-weight:700;font-size:36px;margin-top:20px'>✓ offene Rechnungen mahnen</div><div style='font-family:IT;font-weight:700;font-size:36px;margin-top:10px'>✓ große Zahlungen planen</div></div></div><div class='pill' data-d='1.4' style='left:620px;top:270px;transform:rotate(5deg)'>speichern ↓</div><div class='tag' data-d='2' style='left:220px;top:330px'>→ einem Chef schicken</div>"
+  }
+ ],
+ "pose_ende": "r_neutral",
+ "ende": {
+  "cta": "Speichern & einem Chef schicken ✓",
+  "hinweis": "Beispielrechnung · deine Zahlen können anders sein"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "typ": "karussell",
+ "fuss": "",
+ "folien": [
+  {
+   "label": "BÜRO DIGITAL",
+   "hook": "WANN EXCEL<br><em>NICHT MEHR</em><br>REICHT.",
+   "hg": 112,
+   "text": "5 Warnsignale. <b>Wie viele hast du?</b>",
+   "note": "wisch → "
+  },
+  {
+   "label": "1 · VERSIONEN",
+   "hook": "„FINAL_V3_<br><em>NEU.XLSX“</em>",
+   "hg": 100,
+   "text": "Drei Leute, drei Versionen. Keiner weiß, welche stimmt."
+  },
+  {
+   "label": "2 · ABTIPPEN",
+   "hook": "DOPPELT<br><em>GETIPPT.</em>",
+   "hg": 120,
+   "text": "Angebot in Word, Liste in Excel, Rechnung im Programm – jede Kopie ist eine Fehlerquelle."
+  },
+  {
+   "label": "3 · KOPFMONOPOL",
+   "hook": "NUR EINER<br><em>BLICKT<br>DURCH.</em>",
+   "hg": 112,
+   "text": "Die Formeln kennt nur einer. Ist er krank oder im Urlaub, steht das Büro."
+  },
+  {
+   "label": "4 + 5 · KEIN ÜBERBLICK",
+   "hook": "UND<br><em>DIESE ZWEI.</em>",
+   "hg": 120,
+   "ck": [
+    "Lagerbestand stimmt nie mit der Liste",
+    "Eine Auswertung dauert einen halben Tag"
+   ],
+   "text": "<b>3 oder mehr erkannt?</b> Dann lohnt der Blick auf eine Warenwirtschaft oder ein ERP."
+  },
+  {
+   "cta": true
+  }
+ ]
+}

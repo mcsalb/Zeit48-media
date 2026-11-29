@@ -1,0 +1,59 @@
+{
+ "typ": "karussell",
+ "fuss": "Keine Rechts- oder Steuerberatung · Stand: November 2026",
+ "folien": [
+  {
+   "label": "CHECKLISTE ZUM SPEICHERN",
+   "hook": "INVENTUR<br>OHNE<br><em>ZETTEL-<br>CHAOS.</em>",
+   "hg": 118,
+   "text": "5 Schritte zum Stichtag. <b>Speichern lohnt sich.</b>",
+   "note": "wisch → "
+  },
+  {
+   "label": "1 · TERMIN",
+   "hook": "STICHTAG<br><em>FESTLEGEN.</em>",
+   "hg": 110,
+   "text": "Stichtagsinventur: in der Regel bis zu <b>10 Tage</b> vor oder nach dem Bilanzstichtag. Was sich dazwischen bewegt, sauber fort- oder zurückrechnen."
+  },
+  {
+   "label": "2 · VORBEREITEN",
+   "hook": "ERST<br><em>AUFRÄUMEN.</em>",
+   "hg": 120,
+   "ck": [
+    "Lagerorte beschriften",
+    "Beschädigte und abgelaufene Ware separat stellen und kennzeichnen",
+    "Fremd- und Kommissionsware trennen"
+   ]
+  },
+  {
+   "label": "3 · ZÄHLTEAMS",
+   "hook": "ZÄHLEN UND<br><em>PRÜFEN</em><br>TRENNEN.",
+   "hg": 104,
+   "ck": [
+    "Einer sagt an, einer schreibt, einer prüft",
+    "Keine Warenbewegungen während der Zählung",
+    "Jeden Bereich abhaken – nichts doppelt"
+   ]
+  },
+  {
+   "label": "4 · ZÄHLLISTEN",
+   "hook": "SAUBERE<br><em>LISTEN.</em>",
+   "hg": 120,
+   "ck": [
+    "Fortlaufend nummeriert – auch unbenutzte Listen notieren",
+    "Datum + Namen von Ansager, Schreiber, Prüfer",
+    "Korrekturen lesbar lassen",
+    "Unterschrift oder digitale Freigabe"
+   ]
+  },
+  {
+   "label": "5 · DER TIPP",
+   "hook": "SCANNER<br>STATT<br><em>ZETTEL.</em>",
+   "hg": 120,
+   "text": "Mit Handscanner zählst du direkt in die Warenwirtschaft – keine Abtipp-Fehler, Differenzen sofort sichtbar. Wie das im Betrieb aussieht, zeigt dir <b>MCS aus Albstadt</b>."
+  },
+  {
+   "cta": true
+  }
+ ]
+}

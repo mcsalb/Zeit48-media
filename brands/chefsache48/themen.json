@@ -314,6 +314,77 @@
    "hook": "Ziehst du bei Lieferanten Skonto?",
    "ordner": "brands/chefsache48/posts/KW48/7-so-story",
    "musik": ""
+  },
+  {
+   "datum": "2026-11-30",
+   "kw": 49,
+   "tag": "mo",
+   "format": "reel",
+   "thema": "materialaufschlag",
+   "hook": "Material zum Einkaufspreis weitergeben? Dann zahlst du drauf.",
+   "ordner": "brands/chefsache48/posts/KW49/1-mo-reel",
+   "musik": "keine (siehe Bericht)"
+  },
+  {
+   "datum": "2026-12-01",
+   "kw": 49,
+   "tag": "di",
+   "format": "karussell",
+   "thema": "lager-inventur",
+   "hook": "Inventur ohne Zettelchaos",
+   "ordner": "brands/chefsache48/posts/KW49/2-di-karussell",
+   "musik": "",
+   "werbung": "mcs"
+  },
+  {
+   "datum": "2026-12-02",
+   "kw": 49,
+   "tag": "mi",
+   "format": "bild",
+   "thema": "krankmeldung-eau",
+   "hook": "Krankmeldung: abrufen.",
+   "ordner": "brands/chefsache48/posts/KW49/3-mi-bild",
+   "musik": ""
+  },
+  {
+   "datum": "2026-12-03",
+   "kw": 49,
+   "tag": "do",
+   "format": "reel",
+   "thema": "liquiditaet",
+   "hook": "Weißt du, wie viel Geld in 4 Wochen auf dem Konto ist?",
+   "ordner": "brands/chefsache48/posts/KW49/4-do-reel",
+   "musik": "keine (siehe Bericht)"
+  },
+  {
+   "datum": "2026-12-04",
+   "kw": 49,
+   "tag": "fr",
+   "format": "bild",
+   "thema": "kassennachschau",
+   "hook": "Kassen-Nachschau: unangemeldet.",
+   "ordner": "brands/chefsache48/posts/KW49/5-fr-bild",
+   "musik": ""
+  },
+  {
+   "datum": "2026-12-05",
+   "kw": 49,
+   "tag": "sa",
+   "format": "karussell",
+   "thema": "excel-grenzen",
+   "hook": "Wann Excel nicht mehr reicht",
+   "ordner": "brands/chefsache48/posts/KW49/6-sa-karussell",
+   "musik": ""
+  },
+  {
+   "datum": "2026-12-06",
+   "kw": 49,
+   "tag": "so",
+   "format": "story",
+   "thema": "lager-inventur",
+   "hook": "Zählst du die Inventur noch auf Papier?",
+   "ordner": "brands/chefsache48/posts/KW49/7-so-story",
+   "musik": ""
   }
  ]
 }

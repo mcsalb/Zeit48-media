@@ -1,0 +1,9 @@
+{
+ "typ": "story",
+ "dark": true,
+ "label": "CHEF-FRAGE DER WOCHE",
+ "hook": "ZÄHLST DU<br>DIE INVENTUR<br>NOCH AUF<br><em>PAPIER?</em>",
+ "hg": 118,
+ "text": "<div style=\"height:380px\"></div>",
+ "note": "Checkliste dazu: Karussell vom Dienstag ✓"
+}
