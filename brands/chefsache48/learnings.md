@@ -20,3 +20,4 @@ Jeden Sonntag: Metricool-Zahlen der Vorwoche eintragen (Reichweite, Saves, Share
 - Folgerung: Hook-Problem bleibt (Skip > 80 %). Ab KW49 Timo-Story-Reels: Gesicht + Hook-Satz + Karte ab Frame 0, Stimme. Nächste Woche prüfen, ob Skip-Rate und Zuschauzeit besser werden. Karussells/Bilder weiter als Speicher-Content, Reichweite kommt über Reels.
 - Beste Zeiten laut Metricool weiter 10 Uhr an allen Tagen (zweitbester Slot So 18 Uhr).
 - KW49 Technik: Timo-Reels mit espeak-Platzhalterstimme. Stempel (stamp) mit Zahl + € braucht &nbsp;, sonst Umbruch und Überlappung mit Timos Kopf; Label kurz halten (sonst stößt es an „SCHRITT n/N“).
+- KW49 Musik: Audio-Katalog weiter „Authorization Error“ → beide Reels ohne Musik (nur Sprachspur). Metricool-IDs KW49: 446354542, 446354552, 446354558, 446354567, 446354578, 446354594, 446354607 (Story).
