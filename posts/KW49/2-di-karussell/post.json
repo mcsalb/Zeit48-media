@@ -1,0 +1,10 @@
+{"typ":"karussell","theme":"dark","thema":"hoechstarbeitszeit-8-10","fuss":"HÖCHSTARBEITSZEIT · § 3 ARBZG",
+ "folien":[
+  {"label":"REGEL SCHRITT FÜR SCHRITT","hook":"10 STUNDEN<br><em>ARBEITEN?</em>","hookGroesse":170,"text":"Wann das erlaubt ist – § 3 Arbeitszeitgesetz in 4 Schritten."},
+  {"label":"SCHRITT 1 · § 3 SATZ 1","hook":"8","hookGroesse":340,"text":"Stunden – mehr darf die <b>werktägliche Arbeitszeit</b> grundsätzlich nicht betragen.","element":{"type":"tagesleiste","start":7,"end":17,"titel":"BEISPIEL · 8 STUNDEN","blocks":[{"von":7,"bis":12,"art":"arbeit"},{"von":12,"bis":12.5,"art":"pause"},{"von":12.5,"bis":15.5,"art":"arbeit"}]}},
+  {"label":"SCHRITT 2 · § 3 SATZ 2","hook":"BIS 10 H<br><em>MÖGLICH.</em>","hookGroesse":170,"text":"Verlängern auf bis zu 10 Stunden geht – aber nur mit Ausgleich.","element":{"type":"tagesleiste","start":7,"end":19,"titel":"BEISPIEL · 10 STUNDEN","blocks":[{"von":7,"bis":12,"art":"arbeit"},{"von":12,"bis":12.75,"art":"pause"},{"von":12.75,"bis":15.75,"art":"arbeit"},{"von":15.75,"bis":17.75,"art":"ueber"}]}},
+  {"label":"SCHRITT 3 · DER AUSGLEICH","hook":"IM SCHNITT<br><em>8 STUNDEN.</em>","hookGroesse":160,"text":"Innerhalb von <b>6 Kalendermonaten oder 24 Wochen</b> darf der Durchschnitt 8 Stunden pro Werktag nicht übersteigen.","element":{"type":"wochenbalken","werte":[10,10,9,6,6,6],"tage":["MO","DI","MI","DO","FR","SA"],"grenze":8,"einheit":"h"}},
+  {"label":"SCHRITT 4 · WERKTAGE","hook":"6 × 8<br><em>= 48.</em>","hookGroesse":220,"text":"Werktage sind Montag bis Samstag. Daraus ergeben sich höchstens <b>48 Stunden pro Woche</b> im Schnitt – daher unser Name.","element":{"type":"chips","items":["Werktag = Mo bis Sa","Sonntag ist kein Werktag"]}},
+  {"label":"MIT ZEIT48","hook":"ÜBERSTUNDEN<br><em>IM BLICK.</em>","hookGroesse":150,"element":{"type":"chips","items":["Stempeln per App oder Browser","Überstunden automatisch sichtbar","Pausenstatus auf einen Blick","Berichte für Chef und Büro (Plus)"]}},
+  {"label":"JETZT STARTEN","cta":true}
+ ]}

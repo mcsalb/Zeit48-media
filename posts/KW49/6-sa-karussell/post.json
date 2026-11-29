@@ -1,0 +1,9 @@
+{"typ":"karussell","theme":"light","thema":"vertrauensarbeitszeit","fuss":"MYTHOS VS. FAKT · § 16 ARBZG",
+ "folien":[
+  {"label":"MYTHOS VS. FAKT","hook":"VERTRAUENS-<br>ARBEITSZEIT =<br><em>NICHTS NOTIEREN?</em>","hookGroesse":130,"text":"3 Mythen – und was im Arbeitszeitgesetz steht. Wisch dich durch."},
+  {"label":"MYTHOS 1","element":{"type":"mythos","mythos":"Bei Vertrauensarbeitszeit muss niemand etwas aufschreiben.","fakt":"Arbeitszeit über 8 Stunden pro Werktag muss aufgezeichnet werden (§ 16 Abs. 2 ArbZG) – egal, welches Arbeitszeitmodell."}},
+  {"label":"MYTHOS 2","element":{"type":"mythos","mythos":"Nach der Lohnabrechnung kann der Stundenzettel weg.","fakt":"Die Nachweise sind mindestens 2 Jahre aufzubewahren (§ 16 Abs. 2 ArbZG)."}},
+  {"label":"MYTHOS 3","element":{"type":"mythos","mythos":"Überstunden notieren ist allein Sache der Mitarbeitenden.","fakt":"Das Gesetz verpflichtet den Arbeitgeber, die Zeiten aufzuzeichnen (§ 16 Abs. 2 ArbZG)."}},
+  {"label":"MIT ZEIT48","hook":"SAUBER<br><em>DOKUMENTIERT.</em>","hookGroesse":160,"element":{"type":"checkliste","items":["Jede Buchung gespeichert","Überstunden automatisch sichtbar","CSV-Export für jedes Lohnbüro","Hosting in Deutschland"]}},
+  {"label":"JETZT STARTEN","cta":true}
+ ]}

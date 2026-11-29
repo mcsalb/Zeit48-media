@@ -1,0 +1,58 @@
+{
+ "wortmarke": "ZEIT<b>48</b>",
+ "farben": {
+  "acc": "#D4AF37",
+  "acc2": "#866719",
+  "dk": "#121212",
+  "bg": "#F4F3F0"
+ },
+ "schritte": true,
+ "saetze": [
+  {
+   "text": "Feierabend. Und der Timer [läuft noch.]",
+   "label": "funktion — stempeluhr",
+   "pose": "r_wow",
+   "pose2": "r_kinn",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:150px;top:40px;width:560px;height:330px;transform:rotate(-3deg)'><div style='padding:28px 34px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>ZEIT48 · STEMPELUHR</div><div style='display:flex;align-items:center;gap:14px;margin-top:20px'><span style='width:22px;height:22px;border-radius:50%;background:#2E9E5B;border:3px solid #1A1A1A'></span><span style='font-family:IT;font-weight:600;font-size:34px'>Eingestempelt 07:02</span></div><div class='big' style='font-size:100px;margin-top:14px'>11:58 h</div><div class='mono' style='font-size:24px;color:#5B564E'>läuft …</div></div></div><div class='pill' data-d='0.8' style='left:620px;top:30px;transform:rotate(6deg)'>19:00 · zu Hause</div><div class='q' data-d='1.4' style='left:800px;top:240px'>?</div>"
+  },
+  {
+   "text": "Am nächsten Morgen stehen da [24 Stunden.]",
+   "sprech": "Am nächsten Morgen stehen da vierundzwanzig Stunden.",
+   "label": "das problem",
+   "pose": "r_shrug",
+   "karten": "<div class='kc' data-d='0' style='left:140px;top:60px;width:600px;height:290px;transform:rotate(3deg)'><div style='padding:30px 36px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>DIENSTAG · 07:00</div><div class='big' style='font-size:120px;margin-top:14px;color:#D2462E'>24:00 h</div><div class='mono' style='font-size:24px;color:#5B564E'>noch eingestempelt</div></div></div><div class='q' data-d='1' style='left:790px;top:160px'>?</div><div class='q' data-d='1.4' style='left:860px;top:280px'>?</div>"
+  },
+  {
+   "text": "Dafür gibt's in Zeit48 die [Grenzzeit.]",
+   "sprech": "Dafür gibt's in Zeit achtundvierzig die Grenzzeit.",
+   "label": "so geht's",
+   "pose": "r_hand",
+   "pose2": "r_zeig2",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:120px;top:60px;width:760px;height:300px;transform:rotate(-2deg)'><div style='padding:30px 38px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>EINSTELLUNG</div><div style='display:flex;justify-content:space-between;align-items:center;margin-top:28px'><span style='font-family:IT;font-weight:600;font-size:38px'>Vergessener Timer</span><span data-d='0.8' style='position:relative;width:96px;height:52px;border-radius:30px;background:var(--acc);border:3px solid #1A1A1A'><i style='position:absolute;right:5px;top:5px;width:36px;height:36px;border-radius:50%;background:#fff;border:3px solid #1A1A1A'></i></span></div><div class='mono' style='font-size:28px;margin-top:26px'>→ automatisch ausstempeln</div></div></div><div class='tag' data-d='1.4' style='left:520px;top:390px'>zur Grenzzeit</div>"
+  },
+  {
+   "text": "Vergessen? Dann wird zur Grenzzeit [automatisch ausgestempelt.]",
+   "label": "funktion — auto-aus",
+   "pose": "r_zeig",
+   "pose2": "s_daumen",
+   "pose2_bei": 0.55,
+   "karten": "<div class='kc' data-d='0' style='left:150px;top:50px;width:560px;height:300px;transform:rotate(-3deg)'><div style='padding:28px 34px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>ZEIT48 · STEMPELUHR</div><div style='display:flex;align-items:center;gap:14px;margin-top:20px'><span style='width:22px;height:22px;border-radius:50%;background:#8A8478;border:3px solid #1A1A1A'></span><span style='font-family:IT;font-weight:600;font-size:34px'>Ausgestempelt</span></div><div class='mono' style='font-size:28px;margin-top:22px'>automatisch zur Grenzzeit</div></div></div><div class='stamp' data-d='1.2' style='left:560px;top:250px;transform:rotate(8deg)'>AUS<small>AUTOMATISCH</small></div>"
+  },
+  {
+   "text": "Kein Korrekturzettel, [keine Nachfrage.] Schon im Basis-Paket.",
+   "sprech": "Kein Korrekturzettel, keine Nachfrage. Schon im Basis-Paket.",
+   "label": "fazit",
+   "pose": "r_zwinker",
+   "pose2": "r_neutral2",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:160px;top:70px;width:600px;height:250px;transform:rotate(-3deg)'><div style='padding:32px 38px'><div style='font-family:IT;font-weight:700;font-size:44px'>✓ Zeiten sauber</div><div style='font-family:IT;font-weight:700;font-size:44px;margin-top:14px'>✓ nichts nachtragen</div></div></div><div class='pill' data-d='1.4' style='left:600px;top:340px;transform:rotate(5deg)'>Basis-Paket</div>"
+  }
+ ],
+ "pose_ende": "r_neutral",
+ "ende": {
+  "cta": "14 Tage kostenlos testen – zeit48.de",
+  "hinweis": ""
+ }
+}

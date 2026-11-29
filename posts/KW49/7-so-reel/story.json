@@ -1,0 +1,67 @@
+{
+ "wortmarke": "ZEIT<b>48</b>",
+ "farben": {
+  "acc": "#D4AF37",
+  "acc2": "#866719",
+  "dk": "#121212",
+  "bg": "#F4F3F0"
+ },
+ "schritte": false,
+ "saetze": [
+  {
+   "text": "POV: Die Stunden-Excel hat [14 Reiter.]",
+   "sprech": "Pov: Die Stunden-Excel hat vierzehn Reiter.",
+   "label": "pov — büroalltag",
+   "pose": "r_wow",
+   "pose2": "r_kinn",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:110px;top:60px;width:860px;height:300px;transform:rotate(-2deg)'><div style='padding:26px 30px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>STUNDEN_2026.XLSX</div><div style='display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;font-family:MO;font-size:22px'><span style='padding:8px 14px;border:3px solid #1A1A1A;border-radius:8px;background:var(--acc)'>Jan</span><span style='padding:8px 14px;border:3px solid #1A1A1A;border-radius:8px'>Feb</span><span style='padding:8px 14px;border:3px solid #1A1A1A;border-radius:8px'>März</span><span style='padding:8px 14px;border:3px solid #1A1A1A;border-radius:8px'>März (2)</span><span style='padding:8px 14px;border:3px solid #1A1A1A;border-radius:8px'>Urlaub</span><span style='padding:8px 14px;border:3px solid #1A1A1A;border-radius:8px'>Urlaub alt</span><span style='padding:8px 14px;border:3px solid #1A1A1A;border-radius:8px'>Max</span><span style='padding:8px 14px;border:3px solid #1A1A1A;border-radius:8px'>Tabelle1</span><span style='padding:8px 14px;border:3px solid #1A1A1A;border-radius:8px'>NICHT LÖSCHEN</span><span style='padding:8px 14px;border:3px solid #1A1A1A;border-radius:8px'>…</span></div></div></div><div class='pill' data-d='1' style='left:640px;top:380px;transform:rotate(4deg)'>14 Reiter</div>"
+  },
+  {
+   "text": "Einer heißt [FINAL_neu_2.]",
+   "sprech": "Einer heißt: Final, neu, zwei.",
+   "label": "pov — büroalltag",
+   "pose": "r_shrug",
+   "karten": "<div class='kc' data-d='0' style='left:170px;top:90px;width:640px;height:200px;transform:rotate(3deg)'><div style='padding:34px 40px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>REITER 14</div><div style='font-family:MO;font-weight:500;font-size:52px;margin-top:16px'>FINAL_neu_2</div></div></div><div class='q' data-d='1' style='left:840px;top:150px'>?</div>"
+  },
+  {
+   "text": "Irgendwer hat [die Formel] überschrieben.",
+   "label": "pov — büroalltag",
+   "pose": "r_kinn",
+   "pose2": "s_stopp",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:140px;top:70px;width:620px;height:260px;transform:rotate(-3deg)'><div style='padding:30px 36px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>ZELLE F17 · SUMME STUNDEN</div><div class='big' style='font-size:96px;margin-top:20px;color:#D2462E'>#BEZUG!</div></div></div><div class='tag' data-d='1.2' style='left:560px;top:350px'>Wer war das?</div>"
+  },
+  {
+   "text": "Und Lisa führt seit März [ihre eigene Liste.]",
+   "sprech": "Und Lisa führt seit März ihre eigene Liste.",
+   "label": "pov — büroalltag",
+   "pose": "r_zeig3",
+   "pose2": "r_shrug",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:170px;top:70px;width:520px;height:280px;transform:rotate(4deg)'><div style='padding:30px 36px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>LISA_STUNDEN.XLSX</div><div style='font-family:IT;font-size:34px;margin-top:22px;line-height:1.4'>Mo 8,5<br>Di 8 (glaub ich)<br>Mi ?</div></div></div><div class='pill' data-d='1.2' style='left:690px;top:120px;transform:rotate(-5deg)'>Version 15</div>"
+  },
+  {
+   "text": "Dann ruft das Lohnbüro: [Welche Version] gilt denn jetzt?",
+   "label": "pov — monatsende",
+   "pose": "r_hand",
+   "pose2": "r_wow",
+   "pose2_bei": 0.55,
+   "karten": "<div class='kc' data-d='0' style='left:150px;top:70px;width:600px;height:260px;transform:rotate(-3deg)'><div style='padding:30px 36px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>EINGEHENDER ANRUF</div><div style='font-family:IT;font-weight:700;font-size:60px;margin-top:20px'>📞 Lohnbüro</div></div></div><div class='q' data-d='1' style='left:800px;top:180px'>?</div><div class='q' data-d='1.4' style='left:860px;top:300px'>?</div>"
+  },
+  {
+   "text": "Oder ihr [stempelt einfach.] Per App, ganz ohne Reiter.",
+   "sprech": "Oder ihr stempelt einfach. Per App, ganz ohne Reiter.",
+   "label": "die lösung",
+   "pose": "s_daumen",
+   "pose2": "r_zwinker",
+   "pose2_bei": 0.5,
+   "karten": "<div class='kc' data-d='0' style='left:180px;top:60px;width:520px;height:280px;transform:rotate(-3deg)'><div style='padding:28px 34px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>ZEIT48 · APP</div><div data-d='0.5' style='position:relative;margin-top:24px;background:var(--acc);border:3px solid #1A1A1A;border-radius:20px;padding:22px;text-align:center;font-family:IT;font-weight:700;font-size:44px'>Einstempeln</div></div></div><div class='tag' data-d='1.5' style='left:640px;top:360px'>0 Reiter</div>"
+  }
+ ],
+ "pose_ende": "r_neutral",
+ "ende": {
+  "cta": "14 Tage kostenlos testen – zeit48.de",
+  "hinweis": ""
+ }
+}

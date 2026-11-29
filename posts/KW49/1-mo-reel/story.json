@@ -1,0 +1,60 @@
+{
+ "wortmarke": "ZEIT<b>48</b>",
+ "farben": {
+  "acc": "#D4AF37",
+  "acc2": "#866719",
+  "dk": "#121212",
+  "bg": "#F4F3F0"
+ },
+ "schritte": true,
+ "saetze": [
+  {
+   "text": "Dein Azubi macht [60 Minuten] Pause. Zu viel?",
+   "sprech": "Dein Azubi macht sechzig Minuten Pause. Zu viel?",
+   "label": "48 sekunden arbeitsrecht",
+   "pose": "r_kinn",
+   "pose2": "r_wow",
+   "pose2_bei": 0.55,
+   "karten": "<div class='kc' data-d='0' style='left:140px;top:50px;width:560px;height:290px;transform:rotate(-4deg)'><div style='padding:30px 34px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>STEMPELUHR · AZUBI</div><div class='big' style='font-size:110px;margin-top:16px'>60:00</div><div class='mono' style='font-size:24px;color:#5B564E;margin-top:6px'>Status: Pause</div></div></div><div class='pill' data-d='0.6' style='left:600px;top:40px;transform:rotate(6deg)'>17 Jahre</div><div class='q' data-d='1.2' style='left:780px;top:210px'>?</div><div class='q' data-d='1.7' style='left:860px;top:320px'>?</div>"
+  },
+  {
+   "text": "Unter 18 gilt das [Jugendarbeitsschutzgesetz.]",
+   "sprech": "Unter achtzehn gilt das Jugendarbeitsschutzgesetz.",
+   "label": "recht — jarbschg",
+   "pose": "r_zeig",
+   "pose2": "r_hand",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:150px;top:70px;width:520px;height:260px;transform:rotate(3deg)'><div style='padding:34px 40px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>STATT ARBZG</div><div class='big' style='font-size:86px;margin-top:18px'>§ 11</div><div class='mono' style='font-size:26px;color:#5B564E;margin-top:6px'>JArbSchG · Ruhepausen</div></div></div><div class='tag' data-d='0.9' style='left:690px;top:120px'>§ 18 Abs. 2 ArbZG</div><div class='pill' data-d='1.5' style='left:710px;top:230px;transform:rotate(-4deg)'>unter 18</div>"
+  },
+  {
+   "text": "Mehr als 4,5 bis 6 Stunden Arbeit: [30 Minuten] Pause.",
+   "sprech": "Mehr als viereinhalb bis sechs Stunden Arbeit: dreißig Minuten Pause.",
+   "label": "§ 11 abs. 1",
+   "pose": "r_hand",
+   "karten": "<div class='kc' data-d='0' style='left:110px;top:60px;width:860px;height:320px;transform:rotate(-2deg)'><div style='padding:30px 38px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>ARBEITSZEIT → PAUSE</div><div style='margin-top:26px;font-family:IT;font-weight:600;font-size:34px'>mehr als 4,5 bis 6 Stunden</div><div style='display:flex;align-items:center;gap:16px;margin-top:12px'><div data-d='0.4' data-w='300' style='height:46px;background:var(--acc);border:3px solid #1A1A1A;border-radius:10px'></div><b style='font-family:IT;font-size:40px'>30 Min.</b></div></div></div>"
+  },
+  {
+   "text": "Mehr als 6 Stunden: [60 Minuten.] Und nur Pausen ab 15 Minuten zählen.",
+   "sprech": "Mehr als sechs Stunden: sechzig Minuten. Und nur Pausen ab fünfzehn Minuten zählen.",
+   "label": "§ 11 abs. 1",
+   "pose": "r_zeig2",
+   "pose2": "s_stopp",
+   "pose2_bei": 0.55,
+   "karten": "<div class='kc' data-d='0' style='left:110px;top:60px;width:860px;height:320px;transform:rotate(-2deg)'><div style='padding:30px 38px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>ARBEITSZEIT → PAUSE</div><div style='margin-top:26px;font-family:IT;font-weight:600;font-size:34px'>mehr als 4,5 bis 6 Stunden</div><div style='display:flex;align-items:center;gap:16px;margin-top:12px'><div style='width:300px;height:46px;background:var(--acc);border:3px solid #1A1A1A;border-radius:10px'></div><b style='font-family:IT;font-size:40px'>30 Min.</b></div><div style='margin-top:20px;font-family:IT;font-weight:600;font-size:34px'>mehr als 6 Stunden</div><div style='display:flex;align-items:center;gap:16px;margin-top:12px'><div data-d='0.3' data-w='600' style='height:46px;background:var(--dk);border:3px solid #1A1A1A;border-radius:10px'></div><b style='font-family:IT;font-size:40px'>60 Min.</b></div></div></div><div class='tag' data-d='2.6' style='left:560px;top:400px'>Abschnitte ab 15 Min.</div>"
+  },
+  {
+   "text": "Also: Der Azubi hat [recht.] Hättest du's gewusst?",
+   "sprech": "Also: Der Azubi hat recht. Hättest du's gewusst?",
+   "label": "fazit",
+   "pose": "s_daumen",
+   "pose2": "r_zwinker",
+   "pose2_bei": 0.45,
+   "karten": "<div class='stamp' data-d='0.3' style='left:200px;top:70px;transform:rotate(-7deg)'>ZU RECHT<small>60 MIN. PAUSE</small></div><div class='pill' data-d='1.8' style='left:560px;top:330px;transform:rotate(4deg)'>Schreib's in die Kommentare</div>"
+  }
+ ],
+ "pose_ende": "r_neutral",
+ "ende": {
+  "cta": "14 Tage kostenlos testen – zeit48.de",
+  "hinweis": "§ 11 JArbSchG · Keine Rechtsberatung"
+ }
+}
