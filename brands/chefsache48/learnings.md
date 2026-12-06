@@ -21,3 +21,12 @@ Jeden Sonntag: Metricool-Zahlen der Vorwoche eintragen (Reichweite, Saves, Share
 - Beste Zeiten laut Metricool weiter 10 Uhr an allen Tagen (zweitbester Slot So 18 Uhr).
 - KW49 Technik: Timo-Reels mit espeak-Platzhalterstimme. Stempel (stamp) mit Zahl + € braucht &nbsp;, sonst Umbruch und Überlappung mit Timos Kopf; Label kurz halten (sonst stößt es an „SCHRITT n/N“).
 - KW49 Musik: Audio-Katalog weiter „Authorization Error“ → beide Reels ohne Musik (nur Sprachspur). Metricool-IDs KW49: 446354542, 446354552, 446354558, 446354567, 446354578, 446354594, 446354607 (Story).
+
+### KW49 (Auswertung 06.12.2026, Daten Metricool 29.11.–06.12.)
+- Keine Post-/Reel-Daten: Die 7 KW49-Entwürfe (446354542 … 446354607) wurden nicht freigegeben und stehen weiter als Entwurf/„Pending“ im Planer → nichts veröffentlicht. Nur die KW48-Story (So 29.11.) lief.
+- Follower stabil bei 4, Kontoreichweite 1 (29.11.), sonst 0. Ohne Veröffentlichung kein Test der Timo-Reels möglich.
+- Folgerung: Freigabe ist der Engpass, nicht der Inhalt. Timo-Reel-Test (Skip-Rate < 80 %?) auf KW50 verschoben; Ralf im Bericht ausdrücklich auf „freigeben“ hinweisen.
+- Beste Zeiten laut Metricool weiter 10 Uhr an allen Tagen (So zweitbester Slot 18 Uhr).
+- KW50 Musik: Audio-Katalog funktioniert jetzt (kein Authorization Error mehr). Suche liefert mehrere Treffer → numerische audioId nötig. Mo „Lofi Street“ (bbox), Do „Beautiful (Instrumental)“ (Jonny Houlihan), audioVolume 20.
+- KW50 Technik: Stempel rechts neben einer Karte nur, wenn die Karte ≤ 470 px breit ist – sonst ragt er über den Rand oder auf Timos Kopf (r_shrug/r_wow heben den Kopf). Sätze mit > 3 Zeilen Headline vermeiden, Reel sonst > 25 s.
+- KW50 Metricool-IDs: 456340616 (Mo), 456340658, 456340677, 456341145 (Do), 456340994, 456341011, 456341025 (Story).

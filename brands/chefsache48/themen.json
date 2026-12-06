@@ -385,6 +385,77 @@
    "hook": "Zählst du die Inventur noch auf Papier?",
    "ordner": "brands/chefsache48/posts/KW49/7-so-story",
    "musik": ""
+  },
+  {
+   "datum": "2026-12-07",
+   "kw": 50,
+   "tag": "mo",
+   "format": "reel",
+   "thema": "zahlungsziel",
+   "hook": "Rechnung erst drei Wochen später? Dann gibst du einen Gratis-Kredit.",
+   "ordner": "brands/chefsache48/posts/KW50/1-mo-reel",
+   "musik": "Lofi Street – bbox (544713431841568)"
+  },
+  {
+   "datum": "2026-12-08",
+   "kw": 50,
+   "tag": "di",
+   "format": "karussell",
+   "thema": "einarbeitung",
+   "hook": "Der erste Tag entscheidet.",
+   "ordner": "brands/chefsache48/posts/KW50/2-di-karussell",
+   "musik": ""
+  },
+  {
+   "datum": "2026-12-09",
+   "kw": 50,
+   "tag": "mi",
+   "format": "bild",
+   "thema": "azubi",
+   "hook": "Azubi halten.",
+   "ordner": "brands/chefsache48/posts/KW50/3-mi-bild",
+   "musik": ""
+  },
+  {
+   "datum": "2026-12-10",
+   "kw": 50,
+   "tag": "do",
+   "format": "reel",
+   "thema": "nachkalkulation",
+   "hook": "Auftrag erledigt. Aber hat er sich wirklich gelohnt?",
+   "ordner": "brands/chefsache48/posts/KW50/4-do-reel",
+   "musik": "Beautiful (Instrumental) – Jonny Houlihan (177945734116924)",
+   "werbung": "zeit48"
+  },
+  {
+   "datum": "2026-12-11",
+   "kw": 50,
+   "tag": "fr",
+   "format": "bild",
+   "thema": "gobd",
+   "hook": "E-Rechnung ausdrucken? Reicht nicht.",
+   "ordner": "brands/chefsache48/posts/KW50/5-fr-bild",
+   "musik": ""
+  },
+  {
+   "datum": "2026-12-12",
+   "kw": 50,
+   "tag": "sa",
+   "format": "karussell",
+   "thema": "telefon",
+   "hook": "„Ruf mich zurück.“ Und dann?",
+   "ordner": "brands/chefsache48/posts/KW50/6-sa-karussell",
+   "musik": ""
+  },
+  {
+   "datum": "2026-12-13",
+   "kw": 50,
+   "tag": "so",
+   "format": "story",
+   "thema": "zahlungsziel",
+   "hook": "Wann schreibst du deine Rechnung?",
+   "ordner": "brands/chefsache48/posts/KW50/7-so-story",
+   "musik": ""
   }
  ]
 }
