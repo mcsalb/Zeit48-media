@@ -19,3 +19,12 @@ Jeden Sonntag: Metricool-Zahlen der Vorwoche eintragen (Reichweite, Saves, Share
 - Geplant: Mo Bild „ERP-Wechsel: 5 Fragen“ (Wechsel), Mi Karussell Integrationen (reybex, „über 100 laut Reybex“, keine einzelnen Plattformen genannt).
 - WebFetch auf m-consult.tech erneut nicht möglich (Freigabe-Timeout) → nur Aussagen aus themen.json.
 - Metricool: alle Posts als Entwurf (LinkedIn + Instagram kombiniert) auf 11:00 angelegt; Karussell auf LinkedIn als PDF.
+
+### KW50 (Auswertung 29.11.–6.12.2026)
+- LinkedIn: Bild „ERP-Wechsel: 5 Fragen“ (30.11.) 3 Impressionen; Karussell Integrationen (2.12.) 1 Impression; keine Reaktionen/Klicks.
+- Instagram: beide Posts Reichweite 0, keine Saves/Shares.
+- Ableitung: Reichweite weiter nahe null – organisch fehlt die Follower-Basis. Inhalte allein lösen das nicht; Profil aktiv teilen (Mitarbeitende, persönliches Profil Ralf) wäre der Hebel.
+- Beste LinkedIn-Zeit laut Metricool weiter werktags 11 Uhr.
+- Geplant: Mo Karussell „Stammdaten an einer Stelle pflegen“ (Chaos), Mi Reel „Datenmigration in 3 Schritten“ (Wechsel) – bewusst ohne reybex-Funktionsbehauptungen.
+- WebFetch auf m-consult.tech nicht versucht/möglich (Freigabe-Timeout in diesem Lauf bei mcs-alb.de).
+- Instagram-Musik: Audio-Katalog 500 „Authorization Error“ → Reel ohne Musik.

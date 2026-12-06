@@ -20,3 +20,13 @@ Jeden Sonntag: Metricool-Zahlen der Vorwoche eintragen (Reichweite, Saves, Share
 - Geplant: Di Karussell „Auswertungen statt Excel“ (Tipps), Do Bild Support (Menschen).
 - PROBLEM: brands/mcs/assets/ enthält nur logo.svg – keine echten Screenshots/Fotos. WebFetch auf mcs-alb.de erneut nicht möglich (Freigabe-Timeout). Posts deshalb ohne Produktbild → Ralf muss echte Bilder (screen-*, foto-*) nach brands/mcs/assets/ hochladen.
 - Metricool: alle Posts als Entwurf (LinkedIn + Instagram kombiniert) auf 11:00 angelegt; Karussell auf LinkedIn als PDF.
+
+### KW50 (Auswertung 29.11.–6.12.2026)
+- LinkedIn: Karussell „Auswertungen statt Excel“ (1.12.) 21 Impressionen, 1 Reaktion, 4 Klicks; Bild Support (3.12.) 12 Impressionen, 0 Reaktionen/Klicks.
+- Instagram: Karussell Reichweite 2, Bild Reichweite 1; 0 Saves/Shares.
+- Ableitung: Das Di-Karussell (LinkedIn-PDF) liefert zum zweiten Mal die meisten Impressionen und Klicks → beibehalten. Instagram praktisch ohne Reichweite.
+- Beste LinkedIn-Zeit laut Metricool weiter werktags 11 Uhr.
+- Geplant: Di Karussell „Jahreswechsel in büro+“ (Pflichten; Rechnungsnummern-Regel per Lexware-Hilfe, E-Rechnung 2027 per IHK geprüft, keine büro+-Funktionen behauptet), Do Reel MCS Flow (Produkte, nur themen.json-Fakten).
+- PROBLEM weiter offen: brands/mcs/assets/ enthält nur logo.svg; WebFetch auf mcs-alb.de erneut Freigabe-Timeout → Posts ohne echtes Produktbild. Echte Bilder (screen-*, foto-*) werden dringend gebraucht.
+- Instagram-Musik: Audio-Katalog liefert jetzt 500 „Authorization Error“ → Reel ohne Musik.
+- Reel-Vorlage: „Vorher“-Box im vs-Block auf dunklem Grund weiterhin sehr kontrastarm.

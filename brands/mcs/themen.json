@@ -180,6 +180,24 @@
    "hook": "Sie rufen an. Wir kennen Ihr System.",
    "ordner": "brands/mcs/posts/KW49/2-do-bild",
    "kw": 49
+  },
+  {
+   "datum": "2026-12-08",
+   "tag": "di",
+   "format": "karussell",
+   "thema": "jahreswechsel-bueroplus",
+   "hook": "Jahreswechsel in büro+? Erst diese Liste.",
+   "ordner": "brands/mcs/posts/KW50/1-di-karussell",
+   "kw": 50
+  },
+  {
+   "datum": "2026-12-10",
+   "tag": "do",
+   "format": "reel",
+   "thema": "mcs-flow",
+   "hook": "Wer hat das Ticket? Und wie lange?",
+   "ordner": "brands/mcs/posts/KW50/2-do-reel",
+   "kw": 50
   }
  ]
 }

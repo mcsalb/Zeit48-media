@@ -162,6 +162,24 @@
    "hook": "Alles läuft. Nur nicht zusammen.",
    "ordner": "brands/m-consult/posts/KW49/2-mi-karussell",
    "kw": 49
+  },
+  {
+   "datum": "2026-12-07",
+   "tag": "mo",
+   "format": "karussell",
+   "thema": "stammdaten",
+   "hook": "Ein Artikel. Drei Systeme. Drei Versionen.",
+   "ordner": "brands/m-consult/posts/KW50/1-mo-karussell",
+   "kw": 50
+  },
+  {
+   "datum": "2026-12-09",
+   "tag": "mi",
+   "format": "reel",
+   "thema": "datenmigration",
+   "hook": "Alles mitnehmen? Lieber nicht.",
+   "ordner": "brands/m-consult/posts/KW50/2-mi-reel",
+   "kw": 50
   }
  ]
 }
