@@ -1,0 +1,60 @@
+{
+ "typ": "karussell",
+ "fuss": "Keine Rechtsberatung · Stand: Dezember 2026",
+ "folien": [
+  {
+   "label": "CHECKLISTE ZUM SPEICHERN",
+   "hook": "DER ERSTE<br><em>TAG</em><br>ENTSCHEIDET.",
+   "hg": 112,
+   "text": "Einarbeitung neuer Leute in 5 Schritten. <b>Speichern für den nächsten Neuen.</b>",
+   "note": "wisch → "
+  },
+  {
+   "label": "1 · VORHER",
+   "hook": "ALLES<br><em>BEREIT.</em>",
+   "hg": 120,
+   "ck": [
+    "Arbeitsplatz, Werkzeug, Arbeitskleidung liegen da",
+    "Zugänge angelegt: PC, Mail, Zeiterfassung",
+    "Team weiß: Wer kommt, ab wann, wofür"
+   ]
+  },
+  {
+   "label": "2 · PAPIERKRAM",
+   "hook": "NACHWEIS<br><em>AM TAG 1.</em>",
+   "hg": 112,
+   "text": "Name und Anschrift, Entgelt und Arbeitszeit spätestens am <b>1. Arbeitstag</b>, die übrigen Angaben binnen 7 Tagen (Nachweisgesetz).",
+   "note": "Seit 2025 meist Textform (E-Mail) möglich – nicht z.&nbsp;B. in Bau, Gastro, Logistik."
+  },
+  {
+   "label": "3 · SICHERHEIT",
+   "hook": "ERST<br><em>UNTER-<br>WEISEN.</em>",
+   "hg": 112,
+   "text": "Arbeitsschutz-Unterweisung <b>vor dem ersten Handgriff</b> (§ 12 ArbSchG). Danach regelmäßig wiederholen.",
+   "ck": [
+    "Gefahren am Arbeitsplatz zeigen",
+    "Notausgang, Erste Hilfe, Feuerlöscher",
+    "Schriftlich festhalten + unterschreiben lassen"
+   ]
+  },
+  {
+   "label": "4 · PATE",
+   "hook": "EIN FESTER<br><em>PATE.</em>",
+   "hg": 112,
+   "ck": [
+    "Ein Ansprechpartner für die ersten Wochen – nicht „frag halt wen“",
+    "Mittagspause am ersten Tag gemeinsam",
+    "Echte Aufgabe schon in Woche 1"
+   ]
+  },
+  {
+   "label": "5 · NACH 4 WOCHEN",
+   "hook": "KURZ<br><em>NACH-<br>FRAGEN.</em>",
+   "hg": 112,
+   "text": "15 Minuten: Was läuft gut? Was fehlt dir? <b>Lieber früh hören als in der Probezeit verlieren.</b>"
+  },
+  {
+   "cta": true
+  }
+ ]
+}

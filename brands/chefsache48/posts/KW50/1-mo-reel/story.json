@@ -1,0 +1,62 @@
+{
+ "wortmarke": "CHEFSACHE<b>48</b>",
+ "farben": {
+  "acc": "#F2A33A",
+  "acc2": "#E08414",
+  "dk": "#1E3B2C",
+  "bg": "#F1ECE2"
+ },
+ "schritte": true,
+ "saetze": [
+  {
+   "text": "Rechnung erst drei Wochen später? Dann gibst du einen [Gratis-Kredit.]",
+   "sprech": "Rechnung erst drei Wochen später? Dann gibst du einen Gratis-Kredit.",
+   "label": "geld — rechnung",
+   "pose": "r_zeig2",
+   "pose2": "r_wow",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:130px;top:50px;width:600px;height:290px;transform:rotate(-4deg)'><div style='padding:30px 34px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>AUFTRAG · BEISPIEL</div><div style='display:flex;justify-content:space-between;margin-top:26px;font-family:IT;font-size:34px'><span>fertig am</span><b>3.11.</b></div><div style='display:flex;justify-content:space-between;margin-top:14px;font-family:IT;font-size:34px'><span>Rechnung am</span><b style='color:#D2462E'>24.11.</b></div></div></div><div class='pill' data-d='0.8' style='left:600px;top:30px;transform:rotate(6deg)'>21 Tage liegen gelassen</div><div class='q' data-d='1.5' style='left:780px;top:230px'>?</div><div class='q' data-d='2' style='left:860px;top:350px'>?</div>"
+  },
+  {
+   "text": "Denn das Zahlungsziel läuft erst [ab der Rechnung.]",
+   "sprech": "Denn das Zahlungsziel läuft erst ab der Rechnung.",
+   "label": "geld — rechnung",
+   "pose": "r_kinn",
+   "pose2": "r_zeig3",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:150px;top:60px;width:250px;height:270px;transform:rotate(-5deg)'><div style='height:62px;background:#E3DDCF;border-bottom:3px solid #1A1A1A;border-radius:23px 23px 0 0;font-family:MO;font-size:24px;display:flex;align-items:center;justify-content:center'>AUFTRAG</div><div class='big' style='text-align:center;font-size:84px;margin-top:20px'>✓</div></div><div class='tag' data-d='0.6' style='left:430px;top:160px'>Uhr steht still</div><div class='kc' data-d='1.2' style='left:690px;top:60px;width:250px;height:270px;transform:rotate(5deg)'><div style='height:62px;background:var(--acc);border-bottom:3px solid #1A1A1A;border-radius:23px 23px 0 0;font-family:MO;font-size:24px;display:flex;align-items:center;justify-content:center'>RECHNUNG</div><div class='big' style='text-align:center;font-size:72px;margin-top:26px'>Tag 0</div></div>"
+  },
+  {
+   "text": "Beispiel: drei Wochen zu spät plus 30 Tage Ziel. Das sind [über sieben Wochen.]",
+   "sprech": "Beispiel: drei Wochen zu spät plus dreißig Tage Ziel. Das sind über sieben Wochen.",
+   "label": "beispielrechnung",
+   "pose": "r_hand",
+   "pose2": "r_shrug",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:110px;top:50px;width:860px;height:320px;transform:rotate(-2deg)'><div style='padding:28px 38px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>BIS DAS GELD DA IST (BEISPIEL)</div><div style='margin-top:24px;font-family:IT;font-weight:600;font-size:32px'>Rechnung sofort</div><div style='display:flex;align-items:center;gap:16px;margin-top:8px'><div data-d='0.4' data-w='300' style='height:46px;background:var(--dk);border:3px solid #1A1A1A;border-radius:10px'></div><b style='font-family:IT;font-size:34px'>30 Tage</b></div><div style='margin-top:20px;font-family:IT;font-weight:600;font-size:32px'>Rechnung 3 Wochen später</div><div style='display:flex;align-items:center;gap:16px;margin-top:8px'><div data-d='1.4' data-w='510' style='height:46px;background:#D2462E;border:3px solid #1A1A1A;border-radius:10px'></div><b style='font-family:IT;font-size:34px'>51 Tage</b></div></div></div><div class='tag' data-d='3' style='left:200px;top:400px;transform:rotate(-2deg)'>Lohn &amp; Material zahlst du vor</div>"
+  },
+  {
+   "text": "Firmenkunden sind 30 Tage nach Rechnungszugang [automatisch im Verzug.]",
+   "sprech": "Firmenkunden sind dreißig Tage nach Rechnungszugang automatisch im Verzug.",
+   "label": "recht — verzug",
+   "pose": "s_stopp",
+   "pose2": "r_zeig",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:130px;top:50px;width:640px;height:280px;transform:rotate(2deg)'><div style='padding:30px 38px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>§ 286 ABS. 3 BGB</div><div style='font-family:IT;font-weight:600;font-size:38px;margin-top:22px'>Rechnung zugegangen</div><div style='font-family:IT;font-weight:600;font-size:38px;margin-top:10px'>+ 30 Tage nicht gezahlt</div></div></div><div class='stamp' data-d='3' style='left:400px;top:230px;transform:rotate(-8deg)'>VERZUG<small>OHNE MAHNUNG</small></div>"
+  },
+  {
+   "text": "Also: Rechnung [am selben Tag] schreiben!",
+   "sprech": "Also: Rechnung am selben Tag schreiben!",
+   "label": "fazit",
+   "pose": "s_daumen",
+   "pose2": "r_zwinker",
+   "pose2_bei": 0.45,
+   "karten": "<div class='kc' data-d='0' style='left:140px;top:60px;width:640px;height:280px;transform:rotate(-3deg)'><div style='padding:30px 38px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>AUFTRAG FERTIG</div><div style='font-family:IT;font-weight:700;font-size:44px;margin-top:22px'>✓ Rechnung raus</div><div class='mono' style='font-size:26px;margin-top:20px;color:var(--dk)'>noch am selben Tag</div></div></div><div class='pill' data-d='1.2' style='left:620px;top:330px;transform:rotate(5deg)'>speichern ↓</div><div class='tag' data-d='1.8' style='left:220px;top:400px'>→ einem Chef schicken</div>"
+  }
+ ],
+ "pose_ende": "r_neutral",
+ "ende": {
+  "cta": "Speichern & einem Chef schicken ✓",
+  "hinweis": "Beispielrechnung · keine Rechtsberatung"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "typ": "karussell",
+ "fuss": "",
+ "folien": [
+  {
+   "label": "BÜRO DIGITAL",
+   "hook": "„RUF MICH<br><em>ZURÜCK.“</em><br>UND DANN?",
+   "hg": 108,
+   "text": "5 Regeln, damit im Büro <b>keine Anfrage verloren geht.</b>",
+   "note": "wisch → "
+  },
+  {
+   "label": "1 · EIN ORT",
+   "hook": "EINE<br><em>LISTE.</em>",
+   "hg": 120,
+   "text": "Kein Klebezettel, kein Notizbuch, kein „merk ich mir“. Jede Anfrage landet an <b>einem</b> Ort – digital, für alle sichtbar."
+  },
+  {
+   "label": "2 · PFLICHTFELDER",
+   "hook": "4 FRAGEN<br><em>PRO ANRUF.</em>",
+   "hg": 112,
+   "ck": [
+    "Wer? Name + Rückrufnummer",
+    "Was? Ein Satz reicht",
+    "Bis wann?",
+    "Wer kümmert sich?"
+   ]
+  },
+  {
+   "label": "3 · EIN NAME",
+   "hook": "JEDE ANFRAGE<br>HAT EINEN<br><em>BESITZER.</em>",
+   "hg": 100,
+   "text": "„Kann das mal wer machen?“ heißt: <b>Keiner macht's.</b>"
+  },
+  {
+   "label": "4 · 24 STUNDEN",
+   "hook": "RÜCKRUF<br><em>BINNEN<br>24 H.</em>",
+   "hg": 112,
+   "text": "Auch wenn's nur heißt: „Termin kann ich dir Donnerstag sagen.“ <b>Kunden wollen wissen, dass es weitergeht.</b>"
+  },
+  {
+   "label": "5 · FREITAG",
+   "hook": "OFFENES<br><em>ABHAKEN.</em>",
+   "hg": 112,
+   "text": "5 Minuten am Freitag: Was ist offen, was überfällig? <b>Dann ist das Wochenende frei.</b>"
+  },
+  {
+   "cta": true
+  }
+ ]
+}

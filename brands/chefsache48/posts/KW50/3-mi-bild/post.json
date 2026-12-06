@@ -1,0 +1,15 @@
+{
+ "typ": "bild",
+ "label": "TEAM · PERSONAL",
+ "hook": "AZUBI<br><em>HALTEN.</em>",
+ "hg": 120,
+ "text": "Halten fängt am ersten Tag an. <b>4 Dinge, die wirken:</b>",
+ "ck": [
+  "Ein fester Ausbilder – nicht „lauf mal mit“",
+  "Echte Aufgaben ab Woche 1, nicht nur fegen",
+  "Alle 4–6 Wochen 10 Minuten Feedback",
+  "Berichtsheft gemeinsam durchgehen"
+ ],
+ "note": "Und: Erfolge laut loben – vor dem Team.",
+ "fuss": ""
+}

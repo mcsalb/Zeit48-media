@@ -1,0 +1,9 @@
+E-Rechnung ausdrucken und abheften? Reicht nicht. 📂
+
+Eingehende E-Rechnungen musst du elektronisch im Originalformat aufbewahren – entscheidend ist die XML-Datei bzw. bei ZUGFeRD der strukturierte Datenteil. Die PDF-Ansicht brauchst du nur zusätzlich, wenn darauf steuerlich wichtige Zusatzinfos stehen, z. B. ein Buchungsvermerk. Und: unverändert und auffindbar ablegen.
+
+💾 Speichern & einem Chef schicken.
+
+Keine Steuerberatung – im Zweifel deinen Steuerberater fragen. Stand Dezember 2026.
+
+#ERechnung #GoBD #Buchhaltung #Büro #Handwerk #KMU #Chefsache48

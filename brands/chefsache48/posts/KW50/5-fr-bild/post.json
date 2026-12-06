@@ -1,0 +1,13 @@
+{
+ "typ": "bild",
+ "label": "PFLICHTEN & FRISTEN",
+ "hook": "E-RECHNUNG<br><em>AUSDRUCKEN?</em><br>REICHT NICHT.",
+ "hg": 92,
+ "text": "Eingehende E-Rechnungen bewahrst du <b>elektronisch im Originalformat</b> auf (GoBD).",
+ "ck": [
+  "Die XML-Datei zählt – bei ZUGFeRD der Datenteil",
+  "PDF-Ansicht nur zusätzlich, wenn Zusatzinfos drauf sind (z. B. Buchungsvermerk)",
+  "Unverändert und auffindbar ablegen – nicht nur im Postfach"
+ ],
+ "fuss": "Keine Steuerberatung · Stand: Dezember 2026"
+}

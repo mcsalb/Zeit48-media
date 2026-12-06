@@ -1,0 +1,62 @@
+{
+ "wortmarke": "CHEFSACHE<b>48</b>",
+ "farben": {
+  "acc": "#F2A33A",
+  "acc2": "#E08414",
+  "dk": "#1E3B2C",
+  "bg": "#F1ECE2"
+ },
+ "schritte": true,
+ "saetze": [
+  {
+   "text": "Auftrag erledigt. Aber hat er sich [wirklich gelohnt?]",
+   "sprech": "Auftrag erledigt. Aber hat er sich wirklich gelohnt?",
+   "label": "geld — nachkalkulation",
+   "pose": "r_kinn",
+   "pose2": "r_zeig",
+   "pose2_bei": 0.55,
+   "karten": "<div class='kc' data-d='0' style='left:140px;top:50px;width:600px;height:280px;transform:rotate(-4deg)'><div style='padding:30px 34px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>AUFTRAG · NR. 2026-214</div><div style='font-family:IT;font-weight:700;font-size:52px;margin-top:26px'>✓ erledigt</div><div class='mono' style='font-size:26px;margin-top:16px;color:var(--dk)'>Gewinn: ???</div></div></div><div class='q' data-d='1' style='left:780px;top:220px'>?</div><div class='q' data-d='1.5' style='left:860px;top:340px'>?</div>"
+  },
+  {
+   "text": "Kalkuliert waren 40 Stunden. Gebraucht habt ihr [52.]",
+   "sprech": "Kalkuliert waren vierzig Stunden. Gebraucht habt ihr zweiundfünfzig.",
+   "label": "beispiel",
+   "pose": "r_hand",
+   "pose2": "r_wow",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:110px;top:60px;width:860px;height:300px;transform:rotate(-2deg)'><div style='padding:30px 38px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>STUNDEN (BEISPIEL)</div><div style='margin-top:26px;font-family:IT;font-weight:600;font-size:32px'>kalkuliert</div><div style='display:flex;align-items:center;gap:16px;margin-top:8px'><div data-d='0.3' data-w='420' style='height:46px;background:var(--dk);border:3px solid #1A1A1A;border-radius:10px'></div><b style='font-family:IT;font-size:34px'>40 h</b></div><div style='margin-top:20px;font-family:IT;font-weight:600;font-size:32px'>tatsächlich</div><div style='display:flex;align-items:center;gap:16px;margin-top:8px'><div data-d='1.6' data-w='546' style='height:46px;background:#D2462E;border:3px solid #1A1A1A;border-radius:10px'></div><b style='font-family:IT;font-size:34px'>52 h</b></div></div></div>"
+  },
+  {
+   "text": "Bei 60 € Stundensatz sind das [720 € weg.]",
+   "sprech": "Bei sechzig Euro Stundensatz sind das siebenhundertzwanzig Euro weg.",
+   "label": "beispielrechnung",
+   "pose": "r_zeig3",
+   "pose2": "r_shrug",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:60px;top:40px;width:470px;height:300px;transform:rotate(-2deg)'><div style='padding:28px 36px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>BEISPIEL</div><div style='display:flex;justify-content:space-between;margin-top:22px;font-family:IT;font-size:34px'><span>Mehrstunden</span><b>12 h</b></div><div data-d='0.8' style='position:relative;display:flex;justify-content:space-between;margin-top:14px;font-family:IT;font-size:34px'><span>× Stundensatz</span><b>60 €</b></div><div data-d='1.6' style='position:relative;display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:3px solid #1A1A1A;font-family:IT;font-size:38px'><span>nicht bezahlt</span><b>720 €</b></div></div></div><div class='stamp' data-d='2.6' style='left:545px;top:110px;transform:rotate(-8deg)'>−720&nbsp;€<small>EIN AUFTRAG</small></div>"
+  },
+  {
+   "text": "Ohne Stunden pro Auftrag [merkst du das nie.]",
+   "sprech": "Ohne Stunden pro Auftrag merkst du das nie.",
+   "label": "das problem",
+   "pose": "s_stopp",
+   "pose2": "r_neutral2",
+   "pose2_bei": 0.6,
+   "karten": "<div class='kc' data-d='0' style='left:140px;top:50px;width:800px;height:280px;transform:rotate(2deg)'><div style='padding:30px 38px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>OHNE NACHKALKULATION</div><div data-d='0.6' style='position:relative;font-family:IT;font-weight:600;font-size:40px;margin-top:22px'>✕ Verlust bleibt unsichtbar</div><div data-d='1.4' style='position:relative;font-family:IT;font-weight:600;font-size:40px;margin-top:12px'>✕ gleicher Fehler beim nächsten</div></div></div>"
+  },
+  {
+   "text": "Also: Zeit [pro Auftrag] erfassen und nach jedem Auftrag vergleichen.",
+   "sprech": "Also: Zeit pro Auftrag erfassen und nach jedem Auftrag vergleichen.",
+   "label": "fazit",
+   "pose": "r_zeig2",
+   "pose2": "r_zwinker",
+   "pose2_bei": 0.5,
+   "karten": "<div class='kc' data-d='0' style='left:140px;top:50px;width:700px;height:270px;transform:rotate(-3deg)'><div style='padding:30px 38px'><div class='mono' style='font-size:22px;color:#8A8478;letter-spacing:3px'>NACH JEDEM AUFTRAG</div><div style='font-family:IT;font-weight:700;font-size:38px;margin-top:20px'>✓ Soll gegen Ist</div><div style='font-family:IT;font-weight:700;font-size:38px;margin-top:10px'>✓ nächste Kalkulation anpassen</div></div></div><div class='tag' data-d='1.2' style='left:180px;top:350px;transform:rotate(-2deg)'>z. B. mit Zeit48</div><div class='pill' data-d='1.8' style='left:620px;top:340px;transform:rotate(5deg)'>speichern ↓</div>"
+  }
+ ],
+ "pose_ende": "r_neutral",
+ "ende": {
+  "cta": "Speichern & einem Chef schicken ✓",
+  "hinweis": "Beispielrechnung · deine Zahlen können anders sein"
+ }
+}
