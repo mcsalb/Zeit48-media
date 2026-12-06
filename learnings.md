@@ -12,6 +12,8 @@ Jeden Sonntag vor der Produktion: Metricool-Zahlen der Vorwoche lesen (Aufrufe/R
 - ArbZG-Reform (wöchentl. Höchstarbeitszeit, Pflicht zur E-Erfassung, Ausnahme Kleinbetriebe) ist Stand 29.11.2026 weiter nur geplant – nicht als geltendes Recht darstellen; „mythos-kleinbetrieb“ deshalb zurückgestellt
 - Ab KW49 alle Reels als Timo-Story-Reels (Gesicht hält länger, siehe KW48). Text-Reels mit reiner Schrift nicht mehr verwenden
 - Humor-POV mit Wiedererkennung („Freitag 17 Uhr“) holt die meiste Reichweite → pro Woche mind. ein POV-Reel, Hook = Alltagssituation
+- Entwürfe gehen nur raus, wenn Ralf sie freigibt: KW49 blieb komplett als Entwurf liegen. Im Bericht deutlich auf die Freigabe hinweisen
+- Bei Bereitschaft/Rufbereitschaft nur Arbeitszeitrecht erklären, keine Aussagen zur Vergütung
 
 ## Wochen
 
@@ -36,3 +38,11 @@ Jeden Sonntag vor der Produktion: Metricool-Zahlen der Vorwoche lesen (Aufrufe/R
 - Bedeutung: Wiedererkennbarer POV-Alltag bringt Reichweite, eine echte Rechtsfrage hält länger. Funktions-Reel ohne Spannung fällt durch → Funktion als kleines Drama erzählen (Problem → Lösung), umgesetzt im Timo-Reel „Timer läuft noch“. Musik ohne erkennbaren Effekt. Feed-Reichweite sehr niedrig, Muster weiter vorläufig.
 - zeit48.de für den Faktencheck erneut nicht abrufbar (Berechtigung). Funktionen nur nach themen.json genannt.
 - KW49 geplant: alle 3 Reels als Timo-Story-Reels (Stimme noch espeak-Platzhalter). Musik: Midnight Dreamer, Stardust (Instr.), Life Is Good (Instr.). Thema „mythos-kleinbetrieb“ zurückgestellt (Reform weiter offen), stattdessen Mythen zu § 16 Abs. 2 ArbZG.
+
+### KW50 (Auswertung 29.11.–6.12.)
+
+- Veröffentlicht wurde nur das Reel „Der Stundenzettel hat einen Kaffeefleck“ (29.11., Text-Reel): 127 Aufrufe, 117 Reichweite – bisher bester Wert –, aber Ø 2,0 s Zuschauzeit, Skip-Rate 88 %, 2 Likes, keine Shares, Saves, Kommentare.
+- Alle 7 KW49-Posts (30.11.–6.12., erste Timo-Reels) sind nicht erschienen: Sie liegen in Metricool weiter als Entwurf (draft, autoPublish false), es kam keine Freigabe. Damit gibt es noch keine Zahlen zu Timo-Reels. Follower unverändert bei 5.
+- Bedeutung: Alltags-POV holt weiter die meiste Reichweite, hält aber nicht (Skip > 85 %). Ob Timo die ersten 3 s besser hält, ist offen, solange keine Timo-Reels laufen. Musik weiter ohne messbaren Effekt.
+- Faktencheck: zeit48.de erneut nicht abrufbar (Freigabe nicht beantwortet). Funktionen nur nach themen.json. ArbZG-Reform weiter Entwurf → „mythos-excel-reicht“ und „checkliste-pruefung“ zurückgestellt, Samstag stattdessen „bereitschaft“ als Mythos vs. Fakt.
+- KW50 geplant: Timo-Reels „Pause am Ende“, „Kein Netz im Keller“ (offline stempeln), „POV: 23:14 Uhr WhatsApp“. Musik: Lofi Street, Motive (Instrumental), Good Vibes.

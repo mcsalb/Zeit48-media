@@ -542,6 +542,81 @@
     "audioId": "2249484511917953",
     "titel": "Life Is Good (Instrumental) – Jonny Houlihan"
    }
+  },
+  {
+   "datum": "2026-12-07",
+   "kw": 50,
+   "tag": "mo",
+   "format": "reel",
+   "thema": "pause-am-ende",
+   "hook": "Pause ans Ende legen und früher gehen?",
+   "ordner": "posts/KW50/1-mo-reel",
+   "musik": {
+    "audioId": "544713431841568",
+    "titel": "Lofi Street – bbox"
+   }
+  },
+  {
+   "datum": "2026-12-08",
+   "kw": 50,
+   "tag": "di",
+   "format": "karussell",
+   "thema": "ersatzruhetag",
+   "hook": "An den Feiertagen gearbeitet?",
+   "ordner": "posts/KW50/2-di-karussell"
+  },
+  {
+   "datum": "2026-12-09",
+   "kw": 50,
+   "tag": "mi",
+   "format": "bild",
+   "thema": "pov-wer-war-wo",
+   "hook": "Wer war wie lange auf der Baustelle?",
+   "ordner": "posts/KW50/3-mi-bild"
+  },
+  {
+   "datum": "2026-12-10",
+   "kw": 50,
+   "tag": "do",
+   "format": "reel",
+   "thema": "stempeln-app",
+   "hook": "Kein Netz im Keller. Und jetzt stempeln?",
+   "ordner": "posts/KW50/4-do-reel",
+   "musik": {
+    "audioId": "1579921342191993",
+    "titel": "Motive (Instrumental) – Giulio Cercato"
+   }
+  },
+  {
+   "datum": "2026-12-11",
+   "kw": 50,
+   "tag": "fr",
+   "format": "bild",
+   "thema": "zahl-48",
+   "hook": "48 Stunden pro Woche",
+   "ordner": "posts/KW50/5-fr-bild"
+  },
+  {
+   "datum": "2026-12-12",
+   "kw": 50,
+   "tag": "sa",
+   "format": "karussell",
+   "thema": "bereitschaft",
+   "hook": "Bereitschaft = Freizeit?",
+   "ordner": "posts/KW50/6-sa-karussell"
+  },
+  {
+   "datum": "2026-12-13",
+   "kw": 50,
+   "tag": "so",
+   "format": "reel",
+   "thema": "pov-urlaub-whatsapp",
+   "hook": "POV: 23:14 Uhr. WhatsApp vom Team.",
+   "ordner": "posts/KW50/7-so-reel",
+   "musik": {
+    "audioId": "423124700418880",
+    "titel": "Good Vibes – Giulio Cercato"
+   }
   }
  ]
 }
