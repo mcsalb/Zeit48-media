@@ -1,0 +1,27 @@
+{
+ "typ": "karussell",
+ "titel": "Jahreswechsel in büro+: Checkliste",
+ "fuss": "Mattes Computersysteme GmbH · Keine Steuerberatung · Stand: Dezember 2026",
+ "folien": [
+  {"label": "JAHRESWECHSEL · ZUM SPEICHERN", "hook": "Jahreswechsel<br>in büro+?<br><em>Erst diese Liste.</em>", "hg": 104, "text": "Drei Wochen bis Silvester. <b>Was Sie vor dem 31.12. klären sollten</b> – damit der Januar ruhig startet.", "note": "wischen →"},
+  {"label": "1 · ZUERST", "hook": "Vollständige<br><em>Datensicherung.</em>", "hg": 110, "ck": [
+    "Vor Abschlussarbeiten und vor jedem Update",
+    "Sicherung prüfen: lässt sie sich zurückspielen?",
+    "Ablageort und Verantwortlichen festhalten"]},
+  {"label": "2 · BELEGNUMMERN", "hook": "Eindeutig.<br><em>Fortlaufend.</em>", "hg": 120, "vs": [
+    {"l": "Erlaubt, nicht Pflicht", "t": "Jahreskennung in der Rechnungsnummer, z. B. 2027-0001", "gut": true},
+    {"l": "Nicht erlaubt", "t": "Doppelte Nummern oder gelöschte Rechnungen – stornieren statt löschen"}]},
+  {"label": "3 · BESTÄNDE", "hook": "Inventur<br><em>zum Stichtag.</em>", "hg": 120, "ck": [
+    "Termin und Zählbereiche festlegen",
+    "Bewegungen während der Zählung regeln",
+    "Differenzen klären, bevor gebucht wird"], "text": "Mit <b>MCS Lager</b> zählen Sie auf Handgerät, Smartphone oder Tablet – direkt in büro+."},
+  {"label": "4 · AB 1.1.2027", "hook": "E-Rechnung<br><em>im Ausgang.</em>", "hg": 110, "tl": [
+    {"y": "1.1.2027", "d": "Versandpflicht bei Vorjahresumsatz über 800.000 €", "hot": true},
+    {"y": "1.1.2028", "d": "Versandpflicht für alle im inländischen B2B"}], "text": "Testrechnung <b>vor</b> dem Stichtag erzeugen und prüfen."},
+  {"label": "5 · TERMINE", "hook": "Nicht am<br><em>31.12.</em>", "hg": 130, "ck": [
+    "Updates und Anpassungen früh einplanen",
+    "Ansprechpartner zwischen den Jahren klären",
+    "Offene Punkte mit Steuerkanzlei abstimmen"]},
+  {"cta": true}
+ ]
+}

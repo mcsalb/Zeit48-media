@@ -1,0 +1,23 @@
+{
+ "typ": "karussell",
+ "titel": "Stammdaten an einer Stelle pflegen",
+ "fuss": "M-Consult GmbH · Reybex-Partner aus Albstadt",
+ "folien": [
+  {"label": "STAMMDATEN · ZUM SPEICHERN", "hook": "Ein Artikel.<br>Drei Systeme.<br><em>Drei Versionen.</em>", "hg": 104, "text": "Wenn Artikeldaten an mehreren Stellen gepflegt werden, <b>stimmt am Ende keine davon sicher.</b>", "note": "wischen →"},
+  {"label": "1 · DIE SYMPTOME", "hook": "Kennen Sie<br><em>das?</em>", "hg": 120, "x": [
+    "Artikeltext im Shop anders als im Marktplatz",
+    "Gewicht falsch – Versandlabel passt nicht",
+    "Neue Kundenadresse nur in einem System",
+    "Niemand weiß, welche Liste die richtige ist"]},
+  {"label": "2 · DIE REGEL", "hook": "Eine Quelle.<br><em>Alle anderen lesen.</em>", "hg": 104, "text": "Stammdaten werden <b>an genau einer Stelle</b> gepflegt. Shop, Marktplatz und Versand bekommen sie von dort."},
+  {"label": "3 · DER UNTERSCHIED", "hook": "Einmal ändern.<br><em>Überall richtig.</em>", "hg": 104, "vs": [
+    {"l": "Verteilt gepflegt", "t": "Jede Änderung mehrfach – und irgendwo vergessen"},
+    {"l": "Im ERP gepflegt", "t": "Änderung an einer Stelle, angebundene Kanäle ziehen nach", "gut": true}]},
+  {"label": "4 · SO STARTEN SIE", "hook": "Erst<br><em>aufräumen.</em>", "hg": 120, "ck": [
+    "Festlegen, welches System führt",
+    "Pflichtfelder je Kanal sammeln",
+    "Dubletten und Altlasten bereinigen",
+    "Erst dann Kanäle anbinden"]},
+  {"cta": true}
+ ]
+}

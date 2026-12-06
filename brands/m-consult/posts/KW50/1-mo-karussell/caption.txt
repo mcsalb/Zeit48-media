@@ -1,0 +1,13 @@
+Ein Artikel, drei Systeme, drei Versionen – welche stimmt?
+
+Im Handel passiert das schnell: Der Artikeltext wird im Shop angepasst, aber nicht auf dem Marktplatz. Das Gewicht stimmt im Versandtool nicht. Die neue Kundenadresse steht nur in einem System.
+
+Die Folge sind falsche Labels, Rückfragen und Listen, denen niemand mehr traut.
+
+Die Regel dagegen ist einfach: Stammdaten werden an genau einer Stelle gepflegt – im ERP. Shop, Marktplatz und Versand bekommen sie von dort.
+
+Bevor Kanäle angebunden werden, lohnt das Aufräumen: festlegen, welches System führt, Pflichtfelder je Kanal sammeln, Dubletten bereinigen. Erst dann wird verbunden.
+
+Wo werden Ihre Artikeldaten heute gepflegt? Kostenloses 30-Minuten-Erstgespräch: m-consult.tech
+
+#ERP #reybex #Stammdaten #Onlinehandel #Multichannel

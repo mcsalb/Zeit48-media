@@ -1,0 +1,13 @@
+Beim ERP-Wechsel alle Daten mitnehmen? Lieber nicht.
+
+Die Datenmigration entscheidet oft darüber, wie ruhig der Start im neuen System wird. Drei Schritte haben sich bewährt.
+
+Erstens auswählen: Aktive Artikel und Kunden, offene Aufträge und Posten ziehen um. Altdaten bleiben archiviert und auffindbar – sie müssen nicht ins neue System.
+
+Zweitens bereinigen: Dubletten zusammenführen, Pflichtfelder vervollständigen, Einheiten und Formate angleichen. Was hier aufgeräumt wird, muss später niemand korrigieren.
+
+Drittens testen: ein Testimport mit echten Daten, Stichproben durch die Menschen aus dem Tagesgeschäft – erst danach steht der Stichtag.
+
+So begleiten wir Umstiege auf reybex. Kostenloses 30-Minuten-Erstgespräch: m-consult.tech
+
+#ERPWechsel #Datenmigration #reybex #ERP #Mittelstand

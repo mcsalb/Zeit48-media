@@ -1,0 +1,10 @@
+{
+ "typ": "reel",
+ "dark": true,
+ "szenen": [
+  {"dauer": 2.8, "label": "ERP-WECHSEL", "hook": "Alles mitnehmen?<br><em>Lieber nicht.</em>", "hg": 120},
+  {"dauer": 4.4, "label": "1 · AUSWÄHLEN", "hook": "Was zieht<br><em>wirklich um?</em>", "hg": 120, "ck": ["Aktive Artikel und Kunden", "Offene Aufträge und Posten", "Altdaten bleiben archiviert"]},
+  {"dauer": 4.4, "label": "2 · BEREINIGEN", "hook": "Vor dem Umzug<br><em>aufräumen.</em>", "hg": 110, "ck": ["Dubletten zusammenführen", "Pflichtfelder vervollständigen", "Einheiten und Formate angleichen"]},
+  {"dauer": 4.4, "label": "3 · PROBELAUF", "hook": "Testen.<br><em>Dann umziehen.</em>", "hg": 130, "ck": ["Testimport mit echten Daten", "Stichproben vom Fachbereich prüfen", "Erst dann der Stichtag"]}
+ ]
+}

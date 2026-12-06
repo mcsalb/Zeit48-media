@@ -1,0 +1,12 @@
+{
+ "typ": "reel",
+ "dark": true,
+ "szenen": [
+  {"dauer": 2.8, "label": "MCS FLOW", "hook": "Wer hat<br>das Ticket?<br><em>Und wie lange?</em>", "hg": 120},
+  {"dauer": 4.4, "label": "ALLES AN EINER STELLE", "hook": "Tickets. Zeiten.<br><em>Projekte.</em>", "hg": 120, "chips": ["Tickets erfassen und zuweisen", "Zeiten direkt am Vorgang buchen", "Projekte im Blick behalten"]},
+  {"dauer": 4.4, "label": "DER UNTERSCHIED", "hook": "Weniger suchen.<br><em>Mehr erledigen.</em>", "hg": 110, "vs": [
+    {"l": "Vorher", "t": "E-Mails, Zettel, Excel – Zeiten werden am Monatsende geschätzt"},
+    {"l": "Mit MCS Flow", "t": "Jeder Vorgang mit Status, Verantwortlichem und Zeit", "gut": true}]},
+  {"dauer": 4.0, "label": "UND DIE DATEN?", "hook": "Gehostet<br><em>in Deutschland.</em>", "hg": 120, "text": "Optional angebunden an <b>microtech büro+</b>."}
+ ]
+}
