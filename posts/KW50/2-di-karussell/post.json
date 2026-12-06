@@ -1,0 +1,86 @@
+{
+ "typ": "karussell",
+ "theme": "light",
+ "thema": "ersatzruhetag",
+ "fuss": "ERSATZRUHETAG · § 11 ARBZG",
+ "folien": [
+  {
+   "label": "REGEL SCHRITT FÜR SCHRITT",
+   "hook": "AN DEN FEIERTAGEN<br><em>GEARBEITET?</em>",
+   "hookGroesse": 130,
+   "text": "Wenn Sonn- oder Feiertagsarbeit erlaubt ist (§ 10 ArbZG), gibt's einen Ersatzruhetag. So läuft § 11 in 4 Schritten."
+  },
+  {
+   "label": "SCHRITT 1 · SONNTAG",
+   "hook": "2 WOCHEN",
+   "hookGroesse": 190,
+   "text": "Wer an einem <b>Sonntag</b> arbeitet, muss einen Ersatzruhetag bekommen – innerhalb von 2 Wochen, den Beschäftigungstag eingerechnet (§ 11 Abs. 3).",
+   "element": {
+    "type": "chips",
+    "items": [
+     "Sonntag gearbeitet",
+     "→ Ersatzruhetag binnen 2 Wochen"
+    ]
+   }
+  },
+  {
+   "label": "SCHRITT 2 · FEIERTAG",
+   "hook": "8 WOCHEN",
+   "hookGroesse": 190,
+   "text": "Fällt der Feiertag auf einen <b>Werktag</b>, ist der Ersatzruhetag innerhalb von 8 Wochen zu gewähren, den Beschäftigungstag eingerechnet.",
+   "element": {
+    "type": "chips",
+    "items": [
+     "25.12.2026 = Freitag",
+     "26.12.2026 = Samstag",
+     "beides Werktage → 8 Wochen"
+    ]
+   }
+  },
+  {
+   "label": "SCHRITT 3 · § 11 ABS. 1",
+   "hook": "15",
+   "hookGroesse": 340,
+   "text": "Sonntage im Jahr müssen <b>mindestens</b> beschäftigungsfrei bleiben.",
+   "element": {
+    "type": "chips",
+    "items": [
+     "mind. 15 freie Sonntage pro Jahr",
+     "auch wenn Sonntagsarbeit erlaubt ist"
+    ]
+   }
+  },
+  {
+   "label": "SCHRITT 4 · § 11 ABS. 4",
+   "hook": "PLUS<br><em>RUHEZEIT.</em>",
+   "hookGroesse": 170,
+   "text": "Der Ersatzruhetag ist unmittelbar in Verbindung mit der <b>Ruhezeit nach § 5</b> (11 Stunden) zu gewähren – soweit keine technischen oder arbeitsorganisatorischen Gründe entgegenstehen.",
+   "element": {
+    "type": "chips",
+    "items": [
+     "Feierabend",
+     "→ 11 h Ruhezeit (§ 5)",
+     "→ direkt danach der Ersatzruhetag"
+    ]
+   }
+  },
+  {
+   "label": "MIT ZEIT48",
+   "hook": "FEIERTAGE<br><em>IM BLICK.</em>",
+   "hookGroesse": 150,
+   "element": {
+    "type": "chips",
+    "items": [
+     "Feiertage aller 16 Bundesländer",
+     "Stempeln per App oder Browser",
+     "Überstunden automatisch sichtbar",
+     "Abwesenheiten als Kalender-Abo"
+    ]
+   }
+  },
+  {
+   "label": "JETZT STARTEN",
+   "cta": true
+  }
+ ]
+}

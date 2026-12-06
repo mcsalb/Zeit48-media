@@ -1,0 +1,9 @@
+{"typ":"karussell","theme":"dark","thema":"bereitschaft","fuss":"MYTHOS VS. FAKT · BEREITSCHAFT",
+ "folien":[
+  {"label":"MYTHOS VS. FAKT","hook":"BEREITSCHAFT<br>= <em>FREIZEIT?</em>","hookGroesse":150,"text":"3 Mythen zu Bereitschaftsdienst und Rufbereitschaft. Wisch dich durch."},
+  {"label":"MYTHOS 1","element":{"type":"mythos","mythos":"Bereitschaftsdienst ist Freizeit, solange nichts passiert.","fakt":"Wer sich am Arbeitsplatz oder an einem vom Arbeitgeber bestimmten Ort bereithalten muss, leistet Arbeitszeit im Sinne des Arbeitszeitrechts – so EuGH und BAG."}},
+  {"label":"MYTHOS 2","element":{"type":"mythos","mythos":"Rufbereitschaft zählt immer komplett als Arbeitszeit.","fakt":"Grundsätzlich zählt nur der tatsächliche Einsatz. Anders kann es sein, wenn die Vorgaben die freie Zeit sehr stark einschränken (EuGH 2021)."}},
+  {"label":"MYTHOS 3","element":{"type":"mythos","mythos":"Bereitschaft muss niemand aufschreiben.","fakt":"Zählt sie als Arbeitszeit, gelten auch die Höchstgrenzen – und Zeit über 8 Stunden pro Werktag ist aufzuzeichnen (§ 16 Abs. 2 ArbZG)."}},
+  {"label":"MIT ZEIT48","hook":"EINSÄTZE<br><em>SAUBER ERFASST.</em>","hookGroesse":140,"element":{"type":"checkliste","items":["Einsatz per App stempeln","Überstunden automatisch sichtbar","Projektzeiten erfassen (Plus)","CSV-Export für jedes Lohnbüro"]}},
+  {"label":"JETZT STARTEN","cta":true}
+ ]}
