@@ -26,7 +26,7 @@ s_stopp (Hände abwehrend), s_oben (zeigt schräg nach oben), s_daumen.
 Stimme (Ralfs Stimme aus dem Voice Studio), pro Satz i in dieser Reihenfolge:
   1. vo/vs_<i>.wav|mp3, wenn vo/vs_<i>.txt exakt den aktuellen Sprechtext enthält (Cache; mit committen).
   2. Voice-Studio-API, wenn VOICESTUDIO_URL, VOICESTUDIO_KEY und VOICESTUDIO_VOICE gesetzt sind
-     (https://voice.mcs-alb.de:9443, Caddy-Proxy). Ergebnis landet als vo/vs_<i>.wav/.txt im Cache.
+     (IIS auf TestSrv -> Caddy-Filter -> VoiceStudio). Ergebnis landet als vo/vs_<i>.wav/.txt im Cache.
      Ist die API konfiguriert, aber nicht erreichbar: Abbruch (kein stilles espeak im Produktiv-Reel).
   3. sonst Platzhalter espeak-ng (Ausgabe "Stimme: …espeak" prüfen!).
 Ohne Cloud-Zugang lassen sich die vs_-Dateien auch im LAN erzeugen:
