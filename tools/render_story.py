@@ -23,23 +23,53 @@ stamp (Stempel, knallt rein; <small> für Unterzeile), big (große Zahl), mono. 
 Posen (brands/_shared/timo/real/): r_neutral, r_neutral2 (Hände gefaltet/unten), r_zeig, r_zeig2, r_zeig3 (Zeigefinger),
 r_wow (überrascht, Hände hoch), r_shrug (Achselzucken), r_hand (präsentiert zur Seite), r_kinn (nachdenklich), r_zwinker (Daumen + Zwinkern),
 s_stopp (Hände abwehrend), s_oben (zeigt schräg nach oben), s_daumen.
-Stimme: Platzhalter espeak-ng (mb-de6). Liegt im Ordner stimme.wav/stimme.mp3 + "pausen" fehlen nicht -> TODO Voice Studio.
+Stimme (Ralfs Stimme aus dem Voice Studio), pro Satz i in dieser Reihenfolge:
+  1. vo/vs_<i>.wav|mp3, wenn vo/vs_<i>.txt exakt den aktuellen Sprechtext enthält (Cache; mit committen).
+  2. Voice-Studio-API, wenn VOICESTUDIO_URL, VOICESTUDIO_KEY und VOICESTUDIO_VOICE gesetzt sind
+     (IIS auf TestSrv -> Caddy-Filter -> VoiceStudio). Ergebnis landet als vo/vs_<i>.wav/.txt im Cache.
+     Ist die API konfiguriert, aber nicht erreichbar: Abbruch (kein stilles espeak im Produktiv-Reel).
+  3. sonst Platzhalter espeak-ng (Ausgabe "Stimme: …espeak" prüfen!).
+Ohne Cloud-Zugang lassen sich die vs_-Dateien auch im LAN erzeugen:
+  python tools/voicestudio_tts.py --story brands/<marke>/posts/KW49/1-mo-reel/story.json   -> danach vo/vs_* committen.
 """
 import json,sys,os,re,subprocess,wave,http.server,threading,functools
 import numpy as np
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
+def sprechtext(z):
+    return z.get('sprech') or re.sub(r'[\[\]]','',z['text']).replace('%',' Prozent')
+def stimme(vo,i,txt):
+    """Voice-Studio-Aufnahme vo/vs_<i>.(wav|mp3) nutzen, wenn vo/vs_<i>.txt zum aktuellen Sprechtext passt."""
+    t=vo/f'vs_{i}.txt'
+    if not t.exists() or t.read_text(encoding='utf-8').strip()!=txt.strip():return None
+    for ext in ('wav','mp3'):
+        if (vo/f'vs_{i}.{ext}').exists():return vo/f'vs_{i}.{ext}'
+    return None
+def api():
+    """Voice-Studio-Client, wenn VOICESTUDIO_URL/_KEY/_VOICE gesetzt sind, sonst None."""
+    url,key,vc=(os.environ.get(k) for k in ('VOICESTUDIO_URL','VOICESTUDIO_KEY','VOICESTUDIO_VOICE'))
+    if not (url and key and vc):return None
+    sys.path.insert(0,str(Path(__file__).resolve().parent));import voicestudio_tts as vs
+    return vs.Client(url,key,os.environ.get('VOICESTUDIO_CA')),vc
+def aufnehmen(cl,vo,i,txt):
+    c,vc=cl
+    try:data=c.speech(txt,vc,'wav',float(os.environ.get('VOICESTUDIO_SPEED','1.0')),None,'de')
+    except SystemExit as e:sys.exit(f'Voice Studio nicht nutzbar ({e}). Abbruch statt espeak – Freigabe/Schlüssel prüfen oder VOICESTUDIO_URL entfernen.')
+    (vo/f'vs_{i}.wav').write_bytes(data);(vo/f'vs_{i}.txt').write_text(txt,encoding='utf-8');return vo/f'vs_{i}.wav'
 def voice(d,saetze):
-    vo=d/'vo';vo.mkdir(exist_ok=True);SR=22050;gap=.35;t=.25;parts=[];segs=[]
+    vo=d/'vo';vo.mkdir(exist_ok=True);SR=22050;gap=.35;t=.25;parts=[];segs=[];quelle=[];cl=api()
     for i,z in enumerate(saetze):
-        txt=z.get('sprech') or re.sub(r'[\[\]]','',z['text']).replace('%',' Prozent')
-        f=vo/f'l{i}.wav';subprocess.run(['espeak-ng','-v','mb-de6','-s','172','-p','45','-w',str(f),txt],check=True)
+        txt=sprechtext(z);f=vo/f'l{i}.wav';src=stimme(vo,i,txt)
+        if not src and cl:src=aufnehmen(cl,vo,i,txt)
+        if src:subprocess.run(['ffmpeg','-y','-loglevel','error','-i',str(src),'-ac','1','-ar',str(SR),'-sample_fmt','s16',str(f)],check=True);quelle.append('voicestudio')
+        else:subprocess.run(['espeak-ng','-v','mb-de6','-s','172','-p','45','-w',str(f),txt],check=True);quelle.append('espeak')
         w=wave.open(str(f));assert w.getframerate()==SR;a=np.frombuffer(w.readframes(w.getnframes()),dtype=np.int16).astype(np.float32)
         nz=np.where(np.abs(a)>300)[0];a=a[nz[0]:nz[-1]+1];segs.append({'i':i,'t0':round(t,3),'t1':round(t+len(a)/SR,3)});parts.append(a);t+=len(a)/SR+gap
     out=np.zeros(int((t+.1)*SR),dtype=np.float32)
     for s,a in zip(segs,parts):k=int(s['t0']*SR);out[k:k+len(a)]+=a
     w=wave.open(str(vo/'voice.wav'),'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes(np.clip(out,-32767,32767).astype(np.int16).tobytes());w.close()
     json.dump({'segs':segs,'T':round(t+.1,2)},open(vo/'sync.json','w'))
+    print('Stimme:',', '.join(f'{i}:{q}' for i,q in enumerate(quelle)))
 def run(p):
     p=Path(p).resolve();d=p.parent;S=json.loads(p.read_text(encoding='utf-8'));voice(d,S['saetze'])
     class Q(http.server.SimpleHTTPRequestHandler):
