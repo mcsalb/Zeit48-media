@@ -1,0 +1,1 @@
+Firmenkunden sind dreißig Tage nach Rechnungszugang automatisch im Verzug.
