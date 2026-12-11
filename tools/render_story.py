@@ -27,6 +27,8 @@ Stimme (Ralfs Stimme aus dem Voice Studio), pro Satz i in dieser Reihenfolge:
   1. vo/vs_<i>.wav|mp3, wenn vo/vs_<i>.txt exakt den aktuellen Sprechtext enthält (Cache; mit committen).
   2. Voice-Studio-API, wenn VOICESTUDIO_URL, VOICESTUDIO_KEY und VOICESTUDIO_VOICE gesetzt sind
      (IIS auf TestSrv -> Caddy-Filter -> VoiceStudio). Ergebnis landet als vo/vs_<i>.wav/.txt im Cache.
+     Optional: VOICESTUDIO_MODEL (Engine, z. B. omnivoice, voxcpm2, cosyvoice), VOICESTUDIO_INSTRUCT (Stil-Anweisung),
+     VOICESTUDIO_SPEED. Ändern sich Engine/Anweisung, werden alle Sätze neu vertont.
      Ist die API konfiguriert, aber nicht erreichbar: Abbruch (kein stilles espeak im Produktiv-Reel).
   3. sonst Platzhalter espeak-ng (Ausgabe "Stimme: …espeak" prüfen!).
 Ohne Cloud-Zugang lassen sich die vs_-Dateien auch im LAN erzeugen:
@@ -38,10 +40,14 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 def sprechtext(z):
     return z.get('sprech') or re.sub(r'[\[\]]','',z['text']).replace('%',' Prozent')
+def kennung(txt):
+    """Inhalt von vo/vs_<i>.txt: Sprechtext, bei gesetzter Engine/Anweisung plus Einstellungszeile (dann neu vertonen)."""
+    m,ins=os.environ.get('VOICESTUDIO_MODEL',''),os.environ.get('VOICESTUDIO_INSTRUCT','')
+    return txt.strip()+(f'\n#model={m};instruct={ins}' if (m or ins) else '')
 def stimme(vo,i,txt):
-    """Voice-Studio-Aufnahme vo/vs_<i>.(wav|mp3) nutzen, wenn vo/vs_<i>.txt zum aktuellen Sprechtext passt."""
+    """Voice-Studio-Aufnahme vo/vs_<i>.(wav|mp3) nutzen, wenn vo/vs_<i>.txt zu Sprechtext und Einstellungen passt."""
     t=vo/f'vs_{i}.txt'
-    if not t.exists() or t.read_text(encoding='utf-8').strip()!=txt.strip():return None
+    if not t.exists() or t.read_text(encoding='utf-8').strip()!=kennung(txt):return None
     for ext in ('wav','mp3'):
         if (vo/f'vs_{i}.{ext}').exists():return vo/f'vs_{i}.{ext}'
     return None
@@ -53,9 +59,10 @@ def api():
     return vs.Client(url,key,os.environ.get('VOICESTUDIO_CA')),vc
 def aufnehmen(cl,vo,i,txt):
     c,vc=cl
-    try:data=c.speech(txt,vc,'wav',float(os.environ.get('VOICESTUDIO_SPEED','1.0')),None,'de')
+    try:data=c.speech(txt,vc,'wav',float(os.environ.get('VOICESTUDIO_SPEED','1.0')),os.environ.get('VOICESTUDIO_MODEL') or None,'de',
+                      None,os.environ.get('VOICESTUDIO_INSTRUCT') or None)
     except SystemExit as e:sys.exit(f'Voice Studio nicht nutzbar ({e}). Abbruch statt espeak – Freigabe/Schlüssel prüfen oder VOICESTUDIO_URL entfernen.')
-    (vo/f'vs_{i}.wav').write_bytes(data);(vo/f'vs_{i}.txt').write_text(txt,encoding='utf-8');return vo/f'vs_{i}.wav'
+    (vo/f'vs_{i}.wav').write_bytes(data);(vo/f'vs_{i}.txt').write_text(kennung(txt),encoding='utf-8');return vo/f'vs_{i}.wav'
 def voice(d,saetze):
     vo=d/'vo';vo.mkdir(exist_ok=True);SR=22050;gap=.35;t=.25;parts=[];segs=[];quelle=[];cl=api()
     for i,z in enumerate(saetze):
