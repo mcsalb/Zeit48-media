@@ -23,9 +23,13 @@ stamp (Stempel, knallt rein; <small> für Unterzeile), big (große Zahl), mono. 
 Posen (brands/_shared/timo/real/): r_neutral, r_neutral2 (Hände gefaltet/unten), r_zeig, r_zeig2, r_zeig3 (Zeigefinger),
 r_wow (überrascht, Hände hoch), r_shrug (Achselzucken), r_hand (präsentiert zur Seite), r_kinn (nachdenklich), r_zwinker (Daumen + Zwinkern),
 s_stopp (Hände abwehrend), s_oben (zeigt schräg nach oben), s_daumen.
-Stimme: pro Satz i wird vo/vs_<i>.wav bzw. vo/vs_<i>.mp3 (Ralfs Stimme aus dem Voice Studio) verwendet, sofern
-vo/vs_<i>.txt exakt den aktuellen Sprechtext enthält (sonst gilt die Aufnahme als veraltet). Fehlt sie: Platzhalter espeak-ng.
-Die vs_-Dateien erzeugt voicestudio_tts.py auf dem PC im LAN (Voice Studio ist aus der Cloud nicht erreichbar):
+Stimme (Ralfs Stimme aus dem Voice Studio), pro Satz i in dieser Reihenfolge:
+  1. vo/vs_<i>.wav|mp3, wenn vo/vs_<i>.txt exakt den aktuellen Sprechtext enthält (Cache; mit committen).
+  2. Voice-Studio-API, wenn VOICESTUDIO_URL, VOICESTUDIO_KEY und VOICESTUDIO_VOICE gesetzt sind
+     (https://voice.mcs-alb.de:9443, Caddy-Proxy). Ergebnis landet als vo/vs_<i>.wav/.txt im Cache.
+     Ist die API konfiguriert, aber nicht erreichbar: Abbruch (kein stilles espeak im Produktiv-Reel).
+  3. sonst Platzhalter espeak-ng (Ausgabe "Stimme: …espeak" prüfen!).
+Ohne Cloud-Zugang lassen sich die vs_-Dateien auch im LAN erzeugen:
   python tools/voicestudio_tts.py --story brands/<marke>/posts/KW49/1-mo-reel/story.json   -> danach vo/vs_* committen.
 """
 import json,sys,os,re,subprocess,wave,http.server,threading,functools
@@ -41,10 +45,22 @@ def stimme(vo,i,txt):
     for ext in ('wav','mp3'):
         if (vo/f'vs_{i}.{ext}').exists():return vo/f'vs_{i}.{ext}'
     return None
+def api():
+    """Voice-Studio-Client, wenn VOICESTUDIO_URL/_KEY/_VOICE gesetzt sind, sonst None."""
+    url,key,vc=(os.environ.get(k) for k in ('VOICESTUDIO_URL','VOICESTUDIO_KEY','VOICESTUDIO_VOICE'))
+    if not (url and key and vc):return None
+    sys.path.insert(0,str(Path(__file__).resolve().parent));import voicestudio_tts as vs
+    return vs.Client(url,key,os.environ.get('VOICESTUDIO_CA')),vc
+def aufnehmen(cl,vo,i,txt):
+    c,vc=cl
+    try:data=c.speech(txt,vc,'wav',float(os.environ.get('VOICESTUDIO_SPEED','1.0')),None,'de')
+    except SystemExit as e:sys.exit(f'Voice Studio nicht nutzbar ({e}). Abbruch statt espeak – Freigabe/Schlüssel prüfen oder VOICESTUDIO_URL entfernen.')
+    (vo/f'vs_{i}.wav').write_bytes(data);(vo/f'vs_{i}.txt').write_text(txt,encoding='utf-8');return vo/f'vs_{i}.wav'
 def voice(d,saetze):
-    vo=d/'vo';vo.mkdir(exist_ok=True);SR=22050;gap=.35;t=.25;parts=[];segs=[];quelle=[]
+    vo=d/'vo';vo.mkdir(exist_ok=True);SR=22050;gap=.35;t=.25;parts=[];segs=[];quelle=[];cl=api()
     for i,z in enumerate(saetze):
         txt=sprechtext(z);f=vo/f'l{i}.wav';src=stimme(vo,i,txt)
+        if not src and cl:src=aufnehmen(cl,vo,i,txt)
         if src:subprocess.run(['ffmpeg','-y','-loglevel','error','-i',str(src),'-ac','1','-ar',str(SR),'-sample_fmt','s16',str(f)],check=True);quelle.append('voicestudio')
         else:subprocess.run(['espeak-ng','-v','mb-de6','-s','172','-p','45','-w',str(f),txt],check=True);quelle.append('espeak')
         w=wave.open(str(f));assert w.getframerate()==SR;a=np.frombuffer(w.readframes(w.getnframes()),dtype=np.int16).astype(np.float32)

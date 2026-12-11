@@ -13,7 +13,7 @@
 ## Technik
 - `story.json` je Reel → `python3 tools/render_story.py <story.json>` → `reel.mp4` + `cover.jpg` (Schema im Kopf von `tools/render_story.py`).
 - Beispiel: `brands/chefsache48/beispiele/story/story.json`.
-- Stimme: vorerst Platzhalter (espeak). Später Ralfs Voice-Studio-Stimme (API-Schlüssel + Netzwerkfreigabe nötig) oder eingesprochene Datei.
+- Stimme: Ralfs Voice-Studio-Stimme über `https://voice.mcs-alb.de:9443` (Umgebungsvariablen `VOICESTUDIO_URL`, `VOICESTUDIO_KEY`, `VOICESTUDIO_VOICE`). Aufnahmen werden als `vo/vs_<i>.wav` + `.txt` zwischengespeichert und mit committet. Ohne Variablen: Platzhalter espeak. Die Zeile `Stimme: …` in der Ausgabe von render_story.py zeigt pro Satz die Quelle – steht dort `espeak`, das Reel nicht als fertig melden.
 
 ## Marken
 | Marke | Ansprache | farben (acc / acc2 / dk / bg) | wortmarke |
