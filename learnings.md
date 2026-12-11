@@ -11,6 +11,7 @@ Jeden Sonntag vor der Produktion: Metricool-Zahlen der Vorwoche lesen (Aufrufe/R
 - Streitfrage im Hook + Kommentar-Frage in der Caption (Kommentare bisher 0)
 - ArbZG-Reform (wöchentl. Höchstarbeitszeit, Pflicht zur E-Erfassung, Ausnahme Kleinbetriebe) ist Stand 29.11.2026 weiter nur geplant – nicht als geltendes Recht darstellen; „mythos-kleinbetrieb“ deshalb zurückgestellt
 - Ab KW49 alle Reels als Timo-Story-Reels (Gesicht hält länger, siehe KW48). Text-Reels mit reiner Schrift nicht mehr verwenden
+- Stimme seit 11.12.2026: Voice Studio (https://voice.mcs-alb.de, Stimme „Zeit48“). Ausgabe „Stimme: …“ von render_story.py muss bei jedem Satz „voicestudio“ zeigen, sonst ist das Reel nicht fertig. Ein Satz dauert etwa 1 Minute
 - Humor-POV mit Wiedererkennung („Freitag 17 Uhr“) holt die meiste Reichweite → pro Woche mind. ein POV-Reel, Hook = Alltagssituation
 - Entwürfe gehen nur raus, wenn Ralf sie freigibt: KW49 blieb komplett als Entwurf liegen. Im Bericht deutlich auf die Freigabe hinweisen
 - Bei Bereitschaft/Rufbereitschaft nur Arbeitszeitrecht erklären, keine Aussagen zur Vergütung
@@ -46,3 +47,7 @@ Jeden Sonntag vor der Produktion: Metricool-Zahlen der Vorwoche lesen (Aufrufe/R
 - Bedeutung: Alltags-POV holt weiter die meiste Reichweite, hält aber nicht (Skip > 85 %). Ob Timo die ersten 3 s besser hält, ist offen, solange keine Timo-Reels laufen. Musik weiter ohne messbaren Effekt.
 - Faktencheck: zeit48.de erneut nicht abrufbar (Freigabe nicht beantwortet). Funktionen nur nach themen.json. ArbZG-Reform weiter Entwurf → „mythos-excel-reicht“ und „checkliste-pruefung“ zurückgestellt, Samstag stattdessen „bereitschaft“ als Mythos vs. Fakt.
 - KW50 geplant: Timo-Reels „Pause am Ende“, „Kein Netz im Keller“ (offline stempeln), „POV: 23:14 Uhr WhatsApp“. Musik: Lofi Street, Motive (Instrumental), Good Vibes.
+
+### Nachtrag 11.12.
+
+- KW49 und KW50 wurden nicht veröffentlicht, weil die echte Stimme fehlte. Die 6 Reels sind mit der Voice-Studio-Stimme neu vertont. Alle 14 Posts sind neu eingeplant, ein Post pro Tag vom 12.12. bis 25.12., weiter als Entwurf. Die Daten in themen.json → historie zeigen die neuen Termine.
