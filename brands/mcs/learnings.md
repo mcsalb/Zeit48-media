@@ -30,3 +30,10 @@ Jeden Sonntag: Metricool-Zahlen der Vorwoche eintragen (Reichweite, Saves, Share
 - PROBLEM weiter offen: brands/mcs/assets/ enthält nur logo.svg; WebFetch auf mcs-alb.de erneut Freigabe-Timeout → Posts ohne echtes Produktbild. Echte Bilder (screen-*, foto-*) werden dringend gebraucht.
 - Instagram-Musik: Audio-Katalog liefert jetzt 500 „Authorization Error“ → Reel ohne Musik.
 - Reel-Vorlage: „Vorher“-Box im vs-Block auf dunklem Grund weiterhin sehr kontrastarm.
+
+### KW51 (Auswertung 6.–13.12.2026)
+- Metricool: keine Daten (LinkedIn und Instagram, Posts und Reels leer). Grund: Die KW50-Posts (8.12. Karussell Jahreswechsel, 10.12. Reel MCS Flow) stehen weiterhin als Entwurf im Planer – nie freigegeben, also nie veröffentlicht.
+- Beste LinkedIn-Zeit laut Metricool weiter werktags 11 Uhr.
+- Geplant: Di Karussell „büro+-Tipp: Formulare und Layouts“ (Tipps; ZUGFeRD: XML maßgeblich laut BMF-Schreiben 15.10.2025, per Websuche geprüft), Do Bild „Projekt CAD-Stücklisten aus Autodesk Fusion nach büro+“ (Projekte, anonym, nur themen.json-Fakten).
+- PROBLEM weiter offen: brands/mcs/assets/ enthält nur logo.svg; WebFetch auf mcs-alb.de wieder Freigabe-Timeout → erneut ohne echtes Produktbild.
+- Metricool: beide Posts als Entwurf (LinkedIn + Instagram kombiniert) auf 11:00; Karussell auf LinkedIn als PDF.

@@ -28,3 +28,10 @@ Jeden Sonntag: Metricool-Zahlen der Vorwoche eintragen (Reichweite, Saves, Share
 - Geplant: Mo Karussell „Stammdaten an einer Stelle pflegen“ (Chaos), Mi Reel „Datenmigration in 3 Schritten“ (Wechsel) – bewusst ohne reybex-Funktionsbehauptungen.
 - WebFetch auf m-consult.tech nicht versucht/möglich (Freigabe-Timeout in diesem Lauf bei mcs-alb.de).
 - Instagram-Musik: Audio-Katalog 500 „Authorization Error“ → Reel ohne Musik.
+
+### KW51 (Auswertung 6.–13.12.2026)
+- Metricool: keine Daten. Die KW50-Posts (7.12. Karussell Stammdaten, 9.12. Reel Datenmigration) stehen weiterhin als Entwurf im Planer – nie freigegeben, also nie veröffentlicht.
+- Beste LinkedIn-Zeit laut Metricool weiter werktags 11 Uhr.
+- Geplant: Mo Bild „Überverkäufe im Weihnachtsgeschäft“ (Chaos, Checkliste ohne reybex-Funktionsbehauptungen), Mi Karussell „KI im Handel: was heute schon geht“ (KI; reybex-Aussage nur auf themen.json-Niveau: täglicher Bericht / Ereignis-Agent).
+- WebFetch auf mcs-alb.de wieder Freigabe-Timeout; Websuche zu reybex User Exits ohne Treffer → Thema User Exits zurückgestellt.
+- Metricool: beide Posts als Entwurf (LinkedIn + Instagram kombiniert) auf 11:00; Karussell auf LinkedIn als PDF.

@@ -198,6 +198,24 @@
    "hook": "Wer hat das Ticket? Und wie lange?",
    "ordner": "brands/mcs/posts/KW50/2-do-reel",
    "kw": 50
+  },
+  {
+   "datum": "2026-12-15",
+   "tag": "di",
+   "format": "karussell",
+   "thema": "tipp-layout",
+   "hook": "Ihre Rechnung sieht aus wie 2009?",
+   "ordner": "brands/mcs/posts/KW51/1-di-karussell",
+   "kw": 51
+  },
+  {
+   "datum": "2026-12-17",
+   "tag": "do",
+   "format": "bild",
+   "thema": "projekt-cad",
+   "hook": "Stückliste abtippen? Nicht mehr.",
+   "ordner": "brands/mcs/posts/KW51/2-do-bild",
+   "kw": 51
   }
  ]
 }

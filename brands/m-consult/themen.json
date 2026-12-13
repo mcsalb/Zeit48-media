@@ -180,6 +180,24 @@
    "hook": "Alles mitnehmen? Lieber nicht.",
    "ordner": "brands/m-consult/posts/KW50/2-mi-reel",
    "kw": 50
+  },
+  {
+   "datum": "2026-12-14",
+   "tag": "mo",
+   "format": "bild",
+   "thema": "ueberverkaeufe",
+   "hook": "Verkauft. Aber nicht mehr da.",
+   "ordner": "brands/m-consult/posts/KW51/1-mo-bild",
+   "kw": 51
+  },
+  {
+   "datum": "2026-12-16",
+   "tag": "mi",
+   "format": "karussell",
+   "thema": "ki-belege",
+   "hook": "KI im ERP? Weniger Show. Mehr Routine.",
+   "ordner": "brands/m-consult/posts/KW51/2-mi-karussell",
+   "kw": 51
   }
  ]
 }
