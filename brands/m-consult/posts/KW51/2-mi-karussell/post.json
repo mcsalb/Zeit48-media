@@ -1,0 +1,25 @@
+{
+ "typ": "karussell",
+ "titel": "KI im Handel: was heute schon geht",
+ "fuss": "M-Consult GmbH · Reybex-Partner aus Albstadt",
+ "folien": [
+  {"label": "KI IM HANDEL · ZUM SPEICHERN", "hook": "KI im ERP?<br><em>Weniger Show.<br>Mehr Routine.</em>", "hg": 104, "text": "Was im Handelsalltag <b>heute schon sinnvoll</b> ist – und wo der Mensch entscheidet.", "note": "wischen →"},
+  {"label": "1 · BELEGE", "hook": "Belege<br><em>vorsortieren.</em>", "hg": 120, "ck": [
+    "Eingangsbelege auslesen lassen",
+    "Daten dem passenden Vorgang zuordnen",
+    "Freigabe bleibt beim Menschen"]},
+  {"label": "2 · BERICHTE", "hook": "Der Bericht<br><em>kommt von selbst.</em>", "hg": 110, "text": "Ein KI-Agent in reybex kann z. B. <b>jeden Morgen einen Bericht</b> schicken – oder sich melden, wenn ein bestimmtes Ereignis eintritt."},
+  {"label": "3 · AUFFÄLLIGKEITEN", "hook": "Abweichungen<br><em>früh sehen.</em>", "hg": 110, "ck": [
+    "Bestand unter Mindestmenge",
+    "Auftrag hängt länger als üblich",
+    "Ungewöhnlich viele Retouren bei einem Artikel"], "text": "Beispiele für Ereignisse, auf die ein Agent achten kann."},
+  {"label": "4 · DIE GRENZE", "hook": "Vorbereiten.<br><em>Nicht entscheiden.</em>", "hg": 110, "vs": [
+    {"l": "Gut für KI", "t": "Lesen, sortieren, zusammenfassen, erinnern", "gut": true},
+    {"l": "Beim Menschen", "t": "Freigaben, Zahlungen, Entscheidungen über Kunden"}]},
+  {"label": "5 · SO STARTEN SIE", "hook": "Klein<br><em>anfangen.</em>", "hg": 130, "ck": [
+    "Eine wiederkehrende Routine auswählen",
+    "Festlegen, wer freigibt",
+    "Testen, dann ausweiten"]},
+  {"cta": true}
+ ]
+}

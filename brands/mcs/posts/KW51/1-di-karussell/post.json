@@ -1,0 +1,28 @@
+{
+ "typ": "karussell",
+ "titel": "büro+-Tipp: Formulare und Layouts",
+ "fuss": "Mattes Computersysteme GmbH · Albstadt",
+ "folien": [
+  {"label": "BÜRO+-TIPP · FORMULARE", "hook": "Ihre Rechnung<br>sieht aus<br><em>wie 2009?</em>", "hg": 110, "text": "Angebot, Auftragsbestätigung, Lieferschein, Rechnung: <b>Diese Belege sieht Ihr Kunde öfter als Ihre Website.</b>", "note": "wischen →"},
+  {"label": "1 · TYPISCHE BAUSTELLEN", "hook": "Kennen Sie<br><em>das?</em>", "hg": 120, "x": [
+    "Logo unscharf oder nicht mehr aktuell",
+    "Hinweise werden von Hand nachgetragen",
+    "Wichtige Angaben fehlen auf dem Beleg",
+    "Jede Belegart sieht anders aus"]},
+  {"label": "2 · WAS SICH ANPASSEN LÄSST", "hook": "Ein Look.<br><em>Alle Belege.</em>", "hg": 120, "ck": [
+    "Logo, Schrift und Farben im Firmenauftritt",
+    "Zusätzliche Angaben, z. B. Projekt- oder Zeichnungsnummer",
+    "Eigene Texte und Hinweise je Belegart",
+    "Einheitliches Bild von Angebot bis Rechnung"]},
+  {"label": "3 · DER UNTERSCHIED", "hook": "Einmal sauber.<br><em>Jedes Mal richtig.</em>", "hg": 104, "vs": [
+    {"l": "Nachträglich korrigiert", "t": "Hinweise von Hand ergänzen, PDF nachbearbeiten, Belege doppelt prüfen"},
+    {"l": "Im Layout gelöst", "t": "Einmal eingerichtet – jeder Beleg kommt fertig aus büro+", "gut": true}]},
+  {"label": "4 · SO GEHEN SIE VOR", "hook": "Erst sammeln.<br><em>Dann gestalten.</em>", "hg": 110, "ck": [
+    "Alle Belegarten auflisten, die rausgehen",
+    "Wünsche je Beleg notieren",
+    "Testausdruck freigeben lassen",
+    "Erst dann im Alltag nutzen"]},
+  {"label": "5 · UND DIE E-RECHNUNG?", "hook": "Das Layout<br><em>ist nicht alles.</em>", "hg": 120, "text": "Bei der E-Rechnung ist der <b>strukturierte Datensatz</b> maßgeblich – bei ZUGFeRD also das XML, nicht das Bild. Layout und Daten sollten deshalb zueinander passen."},
+  {"cta": true}
+ ]
+}

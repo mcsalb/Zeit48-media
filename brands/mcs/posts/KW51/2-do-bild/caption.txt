@@ -1,0 +1,13 @@
+Die Konstruktion ist fertig – und dann tippt jemand die Stückliste ab.
+
+In vielen Fertigungsbetrieben entsteht die Stückliste im CAD. Ins ERP kommt sie trotzdem oft von Hand: Position für Position, mit dem Risiko von Zahlendrehern und vergessenen Teilen.
+
+In einem Projekt für einen Kunden aus der Fertigung haben wir das gelöst: Stücklisten aus Autodesk Fusion kommen direkt nach microtech büro+.
+
+Die Konstruktion bleibt die Quelle, das ERP übernimmt. Doppelte Erfassung entfällt, und Einkauf und Fertigung arbeiten mit derselben Stückliste wie die Konstruktion.
+
+Solche Schnittstellen und Zusatzmodule entwickeln wir nach Maß – passend zu den Programmen, die bei Ihnen schon laufen.
+
+Wo wird bei Ihnen noch abgetippt? Gespräch vereinbaren: mcs-alb.de
+
+#microtech #bueroplus #Schnittstelle #Maschinenbau #Mittelstand
