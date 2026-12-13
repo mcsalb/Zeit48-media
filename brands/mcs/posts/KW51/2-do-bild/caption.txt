@@ -1,13 +1,13 @@
-Die Konstruktion ist fertig – und dann tippt jemand die Stückliste ab.
+Inventur zum Jahreswechsel: zählen Sie noch mit Klemmbrett und Liste?
 
-In vielen Fertigungsbetrieben entsteht die Stückliste im CAD. Ins ERP kommt sie trotzdem oft von Hand: Position für Position, mit dem Risiko von Zahlendrehern und vergessenen Teilen.
+Gezählt wird am Regal, abgetippt später im Büro – und genau dort entstehen die Übertragungsfehler. Mit MCS Lager fällt dieser Zwischenschritt weg.
 
-In einem Projekt für einen Kunden aus der Fertigung haben wir das gelöst: Stücklisten aus Autodesk Fusion kommen direkt nach microtech büro+.
+Ihre Mitarbeiter erfassen den Ist-Bestand direkt am Regal per Scan. Abweichungen zum Systembestand werden sofort sichtbar, und die Zählung fließt ohne Abtippen zurück nach microtech büro+. Bei chargengeführten Artikeln wird je Charge gezählt.
 
-Die Konstruktion bleibt die Quelle, das ERP übernimmt. Doppelte Erfassung entfällt, und Einkauf und Fertigung arbeiten mit derselben Stückliste wie die Konstruktion.
+MCS Lager läuft auf MDE-Geräten, Smartphones und Tablets. Vorhandene MDE-Geräte lassen sich weiter nutzen; für den Start genügt die Kamera eines Smartphones.
 
-Solche Schnittstellen und Zusatzmodule entwickeln wir nach Maß – passend zu den Programmen, die bei Ihnen schon laufen.
+Neben der Inventur deckt die App auch Ersterfassung, Umlagern, Kommissionieren und Wareneingang ab – entwickelt von uns in Albstadt.
 
-Wo wird bei Ihnen noch abgetippt? Gespräch vereinbaren: mcs-alb.de
+Gespräch vereinbaren: mcs-alb.de
 
-#microtech #bueroplus #Schnittstelle #Maschinenbau #Mittelstand
+#MCSLager #Inventur #microtech #bueroplus #Lager

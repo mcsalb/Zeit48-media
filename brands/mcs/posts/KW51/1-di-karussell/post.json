@@ -1,28 +1,20 @@
 {
  "typ": "karussell",
- "titel": "büro+-Tipp: Formulare und Layouts",
- "fuss": "Mattes Computersysteme GmbH · Albstadt",
+ "titel": "Eingangsrechnungen prüfen und freigeben",
+ "fuss": "Mattes Computersysteme GmbH · Albstadt · Screenshots mit Demodaten",
  "folien": [
-  {"label": "BÜRO+-TIPP · FORMULARE", "hook": "Ihre Rechnung<br>sieht aus<br><em>wie 2009?</em>", "hg": 110, "text": "Angebot, Auftragsbestätigung, Lieferschein, Rechnung: <b>Diese Belege sieht Ihr Kunde öfter als Ihre Website.</b>", "note": "wischen →"},
-  {"label": "1 · TYPISCHE BAUSTELLEN", "hook": "Kennen Sie<br><em>das?</em>", "hg": 120, "x": [
-    "Logo unscharf oder nicht mehr aktuell",
-    "Hinweise werden von Hand nachgetragen",
-    "Wichtige Angaben fehlen auf dem Beleg",
-    "Jede Belegart sieht anders aus"]},
-  {"label": "2 · WAS SICH ANPASSEN LÄSST", "hook": "Ein Look.<br><em>Alle Belege.</em>", "hg": 120, "ck": [
-    "Logo, Schrift und Farben im Firmenauftritt",
-    "Zusätzliche Angaben, z. B. Projekt- oder Zeichnungsnummer",
-    "Eigene Texte und Hinweise je Belegart",
-    "Einheitliches Bild von Angebot bis Rechnung"]},
-  {"label": "3 · DER UNTERSCHIED", "hook": "Einmal sauber.<br><em>Jedes Mal richtig.</em>", "hg": 104, "vs": [
-    {"l": "Nachträglich korrigiert", "t": "Hinweise von Hand ergänzen, PDF nachbearbeiten, Belege doppelt prüfen"},
-    {"l": "Im Layout gelöst", "t": "Einmal eingerichtet – jeder Beleg kommt fertig aus büro+", "gut": true}]},
-  {"label": "4 · SO GEHEN SIE VOR", "hook": "Erst sammeln.<br><em>Dann gestalten.</em>", "hg": 110, "ck": [
-    "Alle Belegarten auflisten, die rausgehen",
-    "Wünsche je Beleg notieren",
-    "Testausdruck freigeben lassen",
-    "Erst dann im Alltag nutzen"]},
-  {"label": "5 · UND DIE E-RECHNUNG?", "hook": "Das Layout<br><em>ist nicht alles.</em>", "hg": 120, "text": "Bei der E-Rechnung ist der <b>strukturierte Datensatz</b> maßgeblich – bei ZUGFeRD also das XML, nicht das Bild. Layout und Daten sollten deshalb zueinander passen."},
+  {"label": "EINGANGSRECHNUNGEN", "hook": "Rechnung drucken?<br><em>Nicht mehr.</em>", "hg": 96, "text": "Prüfen und freigeben im <b>MCS Portal</b> – direkt neben microtech büro+.", "bild": "../mcs/assets/screen-rechnungspruefung-pruefweg.webp"},
+  {"label": "1 · ABHOLEN", "hook": "Aus dem Postfach.<br><em>Automatisch.</em>", "hg": 96, "text": "Ein Ablauf holt Rechnungen aus Postfach oder Scan-Ordner, liest sie und stellt eine <b>Aufgabe zur Prüfung</b>.", "bild": "../mcs/assets/screen-ablauf-editor-ausschnitt.webp"},
+  {"label": "2 · PRÜFEN", "hook": "E-Rechnung<br><em>geprüft.</em>", "hg": 104, "text": "Ist eine E-Rechnung nicht valide, zeigt die Aufgabe <b>die Fehler samt Prüfbericht</b>.", "bild": "../mcs/assets/screen-rechnungspruefung-nicht-valide-ausschnitt.webp"},
+  {"label": "3 · ZUORDNEN", "hook": "Positionen<br><em>zuordnen.</em>", "hg": 104, "text": "Abgleich mit Bestellung, Lieferschein oder Vertrag – <b>in jeder Prüfstufe korrigierbar</b>.", "bild": "../mcs/assets/screen-rechnungspruefung-positionen-ausschnitt.webp"},
+  {"label": "4 · FREIGEBEN", "hook": "Der Mensch<br><em>entscheidet.</em>", "hg": 120, "ck": [
+    "Freigeben, ablehnen oder zurückfragen",
+    "Mehrstufig – ab einer Betragsgrenze zusätzlich die Geschäftsführung",
+    "Fristen, Erinnerung und Vertretung",
+    "Im Browser wie am Handy"]},
+  {"label": "5 · DANACH", "hook": "Jeder Beleg<br><em>an seinem Platz.</em>", "hg": 110, "vs": [
+    {"l": "Vorher", "t": "Ausdrucken, abtippen, Freigabe per Weiterleitung und Zuruf"},
+    {"l": "Mit dem Ablauf", "t": "Nach der Freigabe in büro+ angelegt und im Archiv abgelegt", "gut": true}], "text": "Das MCS Portal läuft <b>auf Ihrem eigenen Server</b> neben büro+."},
   {"cta": true}
  ]
 }

@@ -1,13 +1,13 @@
-Ihre Rechnung sieht noch aus wie 2009? Ihr Kunde sieht sie öfter als Ihre Website.
+Eingangsrechnung ausdrucken, abtippen, zur Freigabe weiterleiten? Das geht auch ohne Papier.
 
-Angebot, Auftragsbestätigung, Lieferschein, Rechnung: Diese Belege sind im Alltag Ihre Visitenkarte. Trotzdem werden Hinweise oft von Hand nachgetragen, das Logo ist unscharf, und jede Belegart sieht anders aus.
+Seit 2025 müssen Unternehmen E-Rechnungen empfangen können. Spätestens dann lohnt es sich, den Weg vom Postfach bis zur Buchung einmal sauber aufzusetzen.
 
-Die Formulare in microtech büro+ lassen sich an Ihren Betrieb anpassen: Logo, Schrift und Farben im Firmenauftritt, zusätzliche Angaben wie Projekt- oder Zeichnungsnummer, eigene Texte je Belegart.
+Mit den Abläufen im MCS Portal holt der Server Rechnungen aus dem Postfach oder Scan-Ordner, liest sie und stellt eine Aufgabe zur Prüfung. Ist eine E-Rechnung nicht valide, sehen Sie die Fehler samt Prüfbericht.
 
-Unser Tipp: Erst alle Belegarten sammeln, die Ihr Haus verlassen, und die Wünsche je Beleg notieren. Dann einen Testausdruck freigeben – und erst danach im Alltag nutzen.
+Die Positionen werden mit Bestellung, Lieferschein oder Vertrag abgeglichen und lassen sich in jeder Prüfstufe korrigieren. Freigegeben wird mehrstufig – ab einer Betragsgrenze zusätzlich durch die Geschäftsführung, im Browser wie am Handy.
 
-Und mit Blick auf die E-Rechnung: Maßgeblich ist der strukturierte Datensatz, bei ZUGFeRD also das XML, nicht das Bild der Rechnung. Layout und Daten sollten zueinander passen.
+Erst nach der Freigabe wird der Beleg in microtech büro+ angelegt und im Archiv abgelegt. Die Entscheidung bleibt beim Menschen, das Portal läuft auf Ihrem eigenen Server neben büro+.
 
-Wir passen Ihre büro+-Formulare an. Gespräch vereinbaren: mcs-alb.de
+Sie möchten sehen, wie das bei Ihnen aussehen könnte? Gespräch vereinbaren: mcs-alb.de
 
-#microtech #bueroplus #ERP #ERechnung #Mittelstand
+#microtech #bueroplus #ERechnung #Rechnungspruefung #Mittelstand

@@ -34,6 +34,8 @@ Jeden Sonntag: Metricool-Zahlen der Vorwoche eintragen (Reichweite, Saves, Share
 ### KW51 (Auswertung 6.–13.12.2026)
 - Metricool: keine Daten (LinkedIn und Instagram, Posts und Reels leer). Grund: Die KW50-Posts (8.12. Karussell Jahreswechsel, 10.12. Reel MCS Flow) stehen weiterhin als Entwurf im Planer – nie freigegeben, also nie veröffentlicht.
 - Beste LinkedIn-Zeit laut Metricool weiter werktags 11 Uhr.
-- Geplant: Di Karussell „büro+-Tipp: Formulare und Layouts“ (Tipps; ZUGFeRD: XML maßgeblich laut BMF-Schreiben 15.10.2025, per Websuche geprüft), Do Bild „Projekt CAD-Stücklisten aus Autodesk Fusion nach büro+“ (Projekte, anonym, nur themen.json-Fakten).
-- PROBLEM weiter offen: brands/mcs/assets/ enthält nur logo.svg; WebFetch auf mcs-alb.de wieder Freigabe-Timeout → erneut ohne echtes Produktbild.
+- Zunächst ohne Produktbild gebaut (Formulare-Karussell, CAD-Bild). Danach hat Ralf mcs-alb.de als erlaubte Domain eingetragen → 19 echte Bilder per curl nach brands/mcs/assets/ geladen (foto-*, screen-*, inkl. MCS Flow hell/dunkel).
+- Neu geplant passend zu den Bildern: Di Karussell „Eingangsrechnungen prüfen und freigeben“ (Fakten von mcs-alb.de/automatisierung-ki.html, 4 Folien mit Screenshots), Do Bild „MCS Lager: Inventur am Regal“ (Fakten von mcs-alb.de/lager.html, Foto lager-regal-smartphone).
+- Bild-Vorlage: Bild läuft in voller Breite → ganze 1600er-Screenshots sind unlesbar klein. Immer auf den relevanten Ausschnitt zuschneiden (Dateien *-ausschnitt.webp, *-pruefweg.webp), Hochformat-Fotos auf Querformat (*-quer.webp).
+- Demodaten in Screenshots zeigen Rechnungsbeträge (Beispielrechnung) → Fußzeile „Screenshots mit Demodaten“.
 - Metricool: beide Posts als Entwurf (LinkedIn + Instagram kombiniert) auf 11:00; Karussell auf LinkedIn als PDF.
