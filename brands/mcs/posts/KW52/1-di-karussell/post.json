@@ -1,0 +1,20 @@
+{
+ "typ": "karussell",
+ "titel": "Belege aufbewahren – GoBD-konform in büro+",
+ "fuss": "Mattes Computersysteme GmbH · Albstadt · Screenshots mit Demodaten",
+ "folien": [
+  {"label": "GOBD & ARCHIV", "hook": "Neues Jahr.<br><em>Alte Belege.</em>", "hg": 110, "text": "Was Sie wie lange aufbewahren müssen – und wie <b>connect ARCHIV+</b> das in microtech büro+ erledigt.", "bild": "../mcs/assets/screen-archiv-liste-ausschnitt.webp"},
+  {"label": "DIE FRISTEN", "hook": "Wie lange<br><em>aufbewahren?</em>", "hg": 110, "ck": [
+    "10 Jahre: Bücher, Inventare, Jahresabschlüsse",
+    "8 Jahre: Buchungsbelege wie Rechnungen (seit 2025)",
+    "6 Jahre: empfangene und gesendete Handelsbriefe",
+    "Start: Ende des Kalenderjahres, in dem der Beleg entstand"], "text": "Bei offenen Steuerverfahren kann die Frist <b>länger laufen</b>."},
+  {"label": "1 · UNVERÄNDERBAR", "hook": "Einmal abgelegt.<br><em>Nie verändert.</em>", "hg": 100, "text": "Jeder Beleg trägt seine <b>Aufbewahrungsfrist</b> und einen Prüfwert. Eine Änderung wird eine neue Version, das Original bleibt.", "bild": "../mcs/assets/screen-archiv-infos-ausschnitt.webp"},
+  {"label": "2 · NACHWEISBAR", "hook": "Jede Ablage<br><em>im Journal.</em>", "hg": 104, "text": "Verkettetes Journal mit Prüfwert (SHA-256), dazu ein <b>nächtlicher Prüflauf</b> über alle Dateien.", "bild": "../mcs/assets/screen-archiv-journal-ausschnitt.webp"},
+  {"label": "3 · E-RECHNUNG", "hook": "XML geprüft.<br><em>Lesbar abgelegt.</em>", "hg": 104, "text": "XRechnung und ZUGFeRD werden nach den <b>Regeln der KoSIT</b> geprüft – auf Ihrem Server. Bei Fehlern gibt es einen Prüfbericht.", "bild": "../mcs/assets/screen-rechnungspruefung-nicht-valide-ausschnitt.webp"},
+  {"label": "4 · LÖSCHEN", "hook": "Erst nach der Frist.<br><em>Nie automatisch.</em>", "hg": 96, "vs": [
+    {"l": "Vorher", "t": "Aktenordner im Keller, Löschen nach Gefühl"},
+    {"l": "Mit connect ARCHIV+", "t": "Gelöscht wird nur über einen freigegebenen Löschlauf", "gut": true}], "text": "Und gefunden wird der Beleg <b>direkt am Vorgang in büro+</b>."},
+  {"cta": true}
+ ]
+}

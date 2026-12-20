@@ -1,0 +1,13 @@
+Neues Jahr, alte Belege: Was dürfen Sie zum Jahreswechsel entsorgen – und was nicht?
+
+Die Fristen im Überblick: Bücher, Inventare und Jahresabschlüsse 10 Jahre. Buchungsbelege wie Rechnungen seit 2025 nur noch 8 Jahre. Handelsbriefe 6 Jahre. Die Frist beginnt jeweils mit dem Ende des Kalenderjahres, in dem der Beleg entstanden ist – bei offenen Steuerverfahren kann sie länger laufen. Im Einzelfall stimmen Sie das bitte mit Ihrer Steuerberatung ab.
+
+Mit connect ARCHIV+ liegt das Archiv direkt in microtech büro+. Abgelegte Belege können nicht verändert werden, jede Änderung wird eine neue Version. Jeder Beleg trägt seine Aufbewahrungsfrist, jede Ablage steht in einem verketteten Journal mit Prüfwert, und ein nächtlicher Prüflauf kontrolliert alle Dateien.
+
+E-Rechnungen im XRechnung- oder ZUGFeRD-Format werden beim Eingang nach den Regeln der KoSIT geprüft – auf Ihrem eigenen Server. Fehlerhafte Rechnungen bekommen einen Prüfbericht.
+
+Gelöscht wird erst nach Ablauf der Frist, nie automatisch und nur über einen freigegebenen Löschlauf.
+
+Wie sieht Ihre Ablage aus? Gespräch vereinbaren: mcs-alb.de
+
+#GoBD #microtech #bueroplus #Archiv #ERechnung

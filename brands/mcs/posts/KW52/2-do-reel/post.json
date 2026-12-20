@@ -1,0 +1,52 @@
+{
+ "typ": "reel",
+ "dark": true,
+ "coverZeit": 1.6,
+ "szenen": [
+  {
+   "dauer": 3.2,
+   "label": "AUTOMATISIERUNG & KI",
+   "hook": "Die KI liest.<br><em>Sie entscheiden.</em>",
+   "hg": 120,
+   "bild": "../mcs/assets/screen-rechnungspruefung-handy-freigabe.webp"
+  },
+  {
+   "dauer": 4.4,
+   "label": "WAS DIE KI LIEST",
+   "hook": "Belege ohne<br><em>festes Format.</em>",
+   "hg": 110,
+   "ck": [
+    "Belege als Foto oder PDF",
+    "Bestellungen per Mail",
+    "Rechnungen ohne XML-Daten"
+   ]
+  },
+  {
+   "dauer": 4.4,
+   "label": "EIN ABLAUF IM MCS PORTAL",
+   "hook": "Klicken statt<br><em>programmieren.</em>",
+   "hg": 110,
+   "text": "Lesen, prüfen, <b>Aufgabe stellen</b> – der Ablauf wartet auf Ihre Entscheidung.",
+   "bild": "../mcs/assets/screen-ablauf-editor-schritt.webp"
+  },
+  {
+   "dauer": 4.4,
+   "label": "FREIGABE",
+   "hook": "Freigeben.<br><em>Auch am Handy.</em>",
+   "hg": 110,
+   "text": "Erst nach der Freigabe entsteht etwas in <b>microtech büro+</b>. (Demodaten)",
+   "bild": "../mcs/assets/screen-rechnungspruefung-handy-aufgabe.webp"
+  },
+  {
+   "dauer": 4.4,
+   "label": "UND OHNE KI?",
+   "hook": "KI ist<br><em>optional.</em>",
+   "hg": 130,
+   "ck": [
+    "Texterkennung, Barcodes und Kontierung laufen ohne KI",
+    "Alles auf Ihrem eigenen Server neben büro+",
+    "KI-Anbieter frei wählbar"
+   ]
+  }
+ ]
+}

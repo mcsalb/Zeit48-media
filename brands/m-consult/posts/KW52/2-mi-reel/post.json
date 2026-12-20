@@ -1,0 +1,56 @@
+{
+ "typ": "reel",
+ "dark": true,
+ "szenen": [
+  {
+   "dauer": 3.0,
+   "label": "ERP-WECHSEL",
+   "hook": "Alles an<br>einem Tag?<br><em>Lieber in Etappen.</em>",
+   "hg": 120
+  },
+  {
+   "dauer": 4.4,
+   "label": "1 · FUNDAMENT",
+   "hook": "Erst die<br><em>Grundlagen.</em>",
+   "hg": 130,
+   "ck": [
+    "Stammdaten übernommen und geprüft",
+    "Rollen und Rechte eingerichtet",
+    "Nummernkreise und Belege festgelegt"
+   ]
+  },
+  {
+   "dauer": 4.4,
+   "label": "2 · EIN KANAL ZUERST",
+   "hook": "Klein<br><em>anfangen.</em>",
+   "hg": 130,
+   "ck": [
+    "Mit einem Shop oder Marktplatz starten",
+    "Ergebnisse parallel kontrollieren",
+    "Dann die weiteren Kanäle"
+   ]
+  },
+  {
+   "dauer": 4.4,
+   "label": "3 · ABNAHME",
+   "hook": "Jeder Meilenstein<br><em>wird abgenommen.</em>",
+   "hg": 104,
+   "ck": [
+    "Kriterien vorher festlegen",
+    "Fachbereich testet mit echten Vorgängen",
+    "Plan B für jeden Stichtag"
+   ]
+  },
+  {
+   "dauer": 4.0,
+   "label": "DER UNTERSCHIED",
+   "hook": "Weniger Risiko.<br><em>Mehr Ruhe.</em>",
+   "hg": 120,
+   "ck": [
+    "Jeder Schritt geprüft, bevor der nächste startet",
+    "Fehler früh finden, solange sie klein sind",
+    "Das Team wächst Schritt für Schritt hinein"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+Bucht die KI selbst in büro+? Nein. Sie liest – entscheiden tun Sie.
+
+Mit den Abläufen im MCS Portal übernimmt die KI das Lesen von Belegen ohne festes Format: Fotos und PDFs, Bestellungen per Mail, Rechnungen ohne XML-Daten. Was sie liest, ist ein Vorschlag.
+
+Eine per KI gelesene Rechnung geht immer zur Freigabe an einen Menschen – als Aufgabe im Browser oder am Handy. Erst danach entsteht etwas in microtech büro+.
+
+Die KI ist optional. Texterkennung, Barcodes, Postfach-Regeln und Kontierung arbeiten ohne KI, direkt auf Ihrem eigenen Server. Wenn Sie KI nutzen möchten, wählen Sie den Anbieter, etwa Claude oder ChatGPT.
+
+Zwischen den Jahren ist ein guter Moment, sich einen wiederkehrenden Beleg auszusuchen, der künftig von allein kommen soll.
+
+Gespräch vereinbaren: mcs-alb.de
+
+Frohe Weihnachten aus Albstadt!
+
+#microtech #bueroplus #KI #Automatisierung #Mittelstand
