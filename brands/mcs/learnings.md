@@ -39,3 +39,11 @@ Jeden Sonntag: Metricool-Zahlen der Vorwoche eintragen (Reichweite, Saves, Share
 - Bild-Vorlage: Bild läuft in voller Breite → ganze 1600er-Screenshots sind unlesbar klein. Immer auf den relevanten Ausschnitt zuschneiden (Dateien *-ausschnitt.webp, *-pruefweg.webp), Hochformat-Fotos auf Querformat (*-quer.webp).
 - Demodaten in Screenshots zeigen Rechnungsbeträge (Beispielrechnung) → Fußzeile „Screenshots mit Demodaten“.
 - Metricool: beide Posts als Entwurf (LinkedIn + Instagram kombiniert) auf 11:00; Karussell auf LinkedIn als PDF.
+
+### KW52 (Auswertung 13.–20.12.2026)
+- Metricool: keine Daten (LinkedIn und Instagram, Posts und Reels leer). Die KW51-Posts (15.12. Karussell Rechnungsprüfung, 17.12. Bild Inventur) stehen weiterhin als Entwurf im Planer – nie freigegeben, also nie veröffentlicht. Dritte Woche in Folge ohne Veröffentlichung.
+- Beste LinkedIn-Zeit laut Metricool weiter werktags 11 Uhr.
+- Geplant: Di Karussell „GoBD und Archiv“ (Pflichten; Fristen 10/8/6 Jahre per IHK Freiburg geprüft; Archivfakten von mcs-alb.de/dokumentenmanagement.html, Produktname dort „connect ARCHIV+“), Do Reel „Die KI liest. Sie entscheiden.“ (Produkte; Fakten von mcs-alb.de/automatisierung-ki.html; KI-Kostengrenze bewusst weggelassen – keine Beträge).
+- Neue Ausschnitte in assets/: screen-archiv-liste/-infos/-journal-ausschnitt, screen-rechnungspruefung-handy-freigabe/-aufgabe, screen-ablauf-editor-schritt. Kleine Ausschnitte (ca. 350–630 px breit) bleiben in der Vorlage gut lesbar; Ausschnitte mit Rechnungsbeträgen der Demodaten möglichst meiden.
+- Website nennt „Seit 1988“, die Abschlussfolie der Vorlage „seit 1989“ → von Ralf klären lassen.
+- Instagram-Musik: Audio-Katalog liefert 403 → Reel ohne Musik.

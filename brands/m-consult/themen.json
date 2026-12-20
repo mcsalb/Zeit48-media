@@ -198,6 +198,24 @@
    "hook": "KI im ERP? Weniger Show. Mehr Routine.",
    "ordner": "brands/m-consult/posts/KW51/2-mi-karussell",
    "kw": 51
+  },
+  {
+   "datum": "2026-12-21",
+   "tag": "mo",
+   "format": "bild",
+   "thema": "versand",
+   "hook": "Adresse kopiert. Label gedruckt. Tracking vergessen.",
+   "ordner": "brands/m-consult/posts/KW52/1-mo-bild",
+   "kw": 52
+  },
+  {
+   "datum": "2026-12-23",
+   "tag": "mi",
+   "format": "reel",
+   "thema": "golive-meilensteine",
+   "hook": "Alles an einem Tag? Lieber in Etappen.",
+   "ordner": "brands/m-consult/posts/KW52/2-mi-reel",
+   "kw": 52
   }
  ]
 }
