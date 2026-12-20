@@ -1,0 +1,13 @@
+{
+ "typ": "karussell",
+ "fuss": "",
+ "folien": [
+  {"label": "BÜRO DIGITAL", "hook": "ZWISCHEN<br>DEN JAHREN:<br><em>ABLAGE<br>DIGITAL.</em>", "hg": 104, "text": "5 Schritte, damit du im neuen Jahr <b>jeden Beleg in Sekunden findest.</b>", "note": "wisch → "},
+  {"label": "1 · EIN EINGANG", "hook": "EIN<br><em>EINGANG.</em>", "hg": 120, "text": "Post, Mails, Kassenzettel: Alles landet an <b>einem</b> Ort – ein Scan-Fach oder ein Postfach. Nicht in fünf Schubladen."},
+  {"label": "2 · DATEINAME", "hook": "EINE<br><em>NAMENS-<br>REGEL.</em>", "hg": 112, "ck": ["Datum zuerst: 2026-12-26", "Dann Firma: Mueller-Baustoffe", "Dann Belegart: Rechnung", "Gleiche Regel für alle im Team"]},
+  {"label": "3 · ORDNER", "hook": "WENIGER<br><em>ORDNER.</em>", "hg": 112, "text": "Jahr → Bereich → fertig. <b>Höchstens zwei Ebenen.</b> Wer zehn Unterordner braucht, sucht wieder."},
+  {"label": "4 · PAPIER", "hook": "ERST REGELN,<br><em>DANN<br>SCHREDDERN.</em>", "hg": 100, "text": "Papier nach dem Scannen wegwerfen geht nur mit festem Ablauf und <b>Verfahrensdokumentation</b>. Kläre das vorher mit deinem Steuerberater."},
+  {"label": "5 · SICHERUNG", "hook": "BACKUP<br><em>NICHT<br>VERGESSEN.</em>", "hg": 112, "text": "Digital heißt auch: Eine Kopie liegt woanders. <b>Ein Festplattencrash darf nicht deine Buchhaltung löschen.</b>"},
+  {"cta": true}
+ ]
+}

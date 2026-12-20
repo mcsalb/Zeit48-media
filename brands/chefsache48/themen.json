@@ -456,6 +456,27 @@
    "hook": "Wann schreibst du deine Rechnung?",
    "ordner": "brands/chefsache48/posts/KW50/7-so-story",
    "musik": ""
+  },
+  {
+   "datum": "2026-12-26",
+   "kw": 52,
+   "tag": "sa",
+   "format": "karussell",
+   "thema": "ablage-digital",
+   "hook": "Zwischen den Jahren: Ablage digital.",
+   "ordner": "brands/chefsache48/posts/KW52/6-sa-karussell",
+   "musik": "",
+   "werbung": "mcs"
+  },
+  {
+   "datum": "2026-12-27",
+   "kw": 52,
+   "tag": "so",
+   "format": "story",
+   "thema": "ablage-digital",
+   "hook": "Wo liegen deine Belege?",
+   "ordner": "brands/chefsache48/posts/KW52/7-so-story",
+   "musik": ""
   }
  ]
 }

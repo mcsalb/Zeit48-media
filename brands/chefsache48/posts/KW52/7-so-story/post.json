@@ -1,0 +1,9 @@
+{
+ "typ": "story",
+ "dark": true,
+ "label": "CHEF-FRAGE DER WOCHE",
+ "hook": "WO LIEGEN<br>DEINE<br><em>BELEGE?</em>",
+ "hg": 130,
+ "text": "<div style=\"height:380px\"></div>",
+ "note": "Ordner oder digital? Karussell vom Samstag ✓"
+}
