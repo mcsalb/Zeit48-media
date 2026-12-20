@@ -1,0 +1,9 @@
+{"typ":"karussell","theme":"light","thema":"ruhezeit-11","fuss":"MYTHOS VS. FAKT · § 5 ARBZG",
+ "folien":[
+  {"label":"MYTHOS VS. FAKT","hook":"SPÄT RAUS,<br>FRÜH WIEDER<br><em>REIN?</em>","hookGroesse":130,"text":"3 Mythen zur Ruhezeit – und was in § 5 Arbeitszeitgesetz steht. Wisch dich durch."},
+  {"label":"MYTHOS 1","element":{"type":"mythos","mythos":"Feierabend um 23 Uhr, Start um 7 Uhr – passt schon.","fakt":"Nach Feierabend gilt eine Ruhezeit von mindestens 11 Stunden (§ 5 Abs. 1 ArbZG). 23 bis 7 Uhr sind nur 8."}},
+  {"label":"MYTHOS 2","element":{"type":"mythos","mythos":"Die 11 Stunden kann man aufteilen – 6 heute, 5 morgen.","fakt":"Das Gesetz verlangt eine ununterbrochene Ruhezeit von mindestens 11 Stunden."}},
+  {"label":"MYTHOS 3","element":{"type":"mythos","mythos":"Die Regel ist in jeder Branche gleich.","fakt":"In einigen Bereichen, z. B. Krankenhäuser, Gastronomie, Verkehr oder Landwirtschaft, darf sie um bis zu 1 Stunde kürzer sein – mit Ausgleich auf mindestens 12 Stunden (§ 5 Abs. 2)."}},
+  {"label":"MIT ZEIT48","hook":"FEIERABEND<br><em>IM BLICK.</em>","hookGroesse":150,"element":{"type":"checkliste","items":["Kommen und Gehen per App gestempelt","Überstunden automatisch sichtbar","Pausenstatus auf einen Blick","CSV-Export für jedes Lohnbüro"]}},
+  {"label":"JETZT STARTEN","cta":true}
+ ]}

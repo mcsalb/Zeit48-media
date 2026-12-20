@@ -617,6 +617,15 @@
     "audioId": "423124700418880",
     "titel": "Good Vibes – Giulio Cercato"
    }
+  },
+  {
+   "datum": "2026-12-26",
+   "kw": 52,
+   "tag": "sa",
+   "format": "karussell",
+   "thema": "ruhezeit-11",
+   "hook": "Spät raus, früh wieder rein?",
+   "ordner": "posts/KW52/6-sa-karussell"
   }
  ]
 }
